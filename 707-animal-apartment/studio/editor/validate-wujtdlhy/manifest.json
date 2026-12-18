@@ -1,0 +1,66 @@
+{
+  "mode": "validate",
+  "frames": 3690,
+  "missing": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20",
+    "S21",
+    "S22",
+    "S23",
+    "S24",
+    "S25",
+    "S26",
+    "S27",
+    "S28",
+    "S29",
+    "S30",
+    "S31",
+    "S32",
+    "S33",
+    "S34",
+    "S35",
+    "S36"
+  ],
+  "errors": [
+    "missing 36 shots"
+  ],
+  "dialogue": {
+    "count": 25,
+    "master_sha256": "c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c",
+    "LUFS": "-17.30",
+    "dBTP": "-2.00"
+  },
+  "stems": {
+    "dialogue": {
+      "path": "/Users/zhouhongli/my-projects/707-animal-apartment/studio/lab/table-read-v2.wav",
+      "sha256": "c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c"
+    },
+    "room": null,
+    "foley": null,
+    "music": null
+  },
+  "manual": [
+    "逐镜动作与轴线、穿帮和近似重复",
+    "口型、拟音接触点与首尾听感",
+    "外挂中文字幕字体、手机安全区和断行",
+    "音画授权、真人审听与发布审批"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "mode": "preview",
+  "frames": 247,
+  "missing": [
+    "S03"
+  ],
+  "errors": [
+    "S03/tech overlapping source frames",
+    "missing 1 shots"
+  ],
+  "dialogue": {
+    "count": 25,
+    "master_sha256": "c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c",
+    "LUFS": "-17.30",
+    "dBTP": "-2.00"
+  },
+  "stems": {
+    "dialogue": {
+      "path": "/Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/preview-gqy3zdqx/dialogue.wav",
+      "sha256": "ba069492041794e493d56f2a2ed86e2895e91e39340317a9f712b052200693cb"
+    },
+    "room": null,
+    "foley": null,
+    "music": null
+  },
+  "manual": [
+    "逐镜动作与轴线、穿帮和近似重复",
+    "口型、拟音接触点与首尾听感",
+    "外挂中文字幕字体、手机安全区和断行",
+    "音画授权、真人审听与发布审批"
+  ],
+  "section": {
+    "core_frames": [
+      26,
+      273
+    ],
+    "actual_frames": [
+      26,
+      273
+    ],
+    "source_stems": {
+      "dialogue": {
+        "path": "/Users/zhouhongli/my-projects/707-animal-apartment/studio/lab/table-read-v2.wav",
+        "sha256": "c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c"
+      }
+    },
+    "cuts": [],
+    "cues": [
+      {
+        "cue": "S02",
+        "start_sample": 5440,
+        "end_sample": 132544,
+        "lost_head": 0,
+        "lost_tail": 0,
+        "needed_pre": 0,
+        "needed_post": 0
+      },
+      {
+        "cue": "S03",
+        "start_sample": 138400,
+        "end_sample": 206752,
+        "lost_head": 0,
+        "lost_tail": 0,
+        "needed_pre": 0,
+        "needed_post": 0
+      },
+      {
+        "cue": "S04",
+        "start_sample": 242080,
+        "end_sample": 386320,
+        "lost_head": 0,
+        "lost_tail": 0,
+        "needed_pre": 0,
+        "needed_post": 0
+      }
+    ]
+  },
+  "size": [
+    360,
+    640
+  ],
+  "music": "none",
+  "inputs": {
+    "/Users/zhouhongli/my-projects/707-animal-apartment/studio/preprod/shotplan.csv": "651105dd2316232390d7a4dba3d37f3821bf3f438db309d1aa78c2c71b5a8367",
+    "/Users/zhouhongli/my-projects/707-animal-apartment/studio/preprod/lines-v2.csv": "774351b0c1bdf0804923d70a0a91f39771f8e2b02c21884b69c726fd27eddbd9",
+    "/Users/zhouhongli/my-projects/707-animal-apartment/studio/preprod/lines-v2.srt": "c5432647f980d06bf28f4b8afda4af75a5074a259587d7a6ebd546f9d492bd40",
+    "/Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/section-ourxkbst/overlap.csv": "e276194d72cba49d80ce0c3840c991fcf30fdcee8da7c5e754494887a8711a1d"
+  }
+}

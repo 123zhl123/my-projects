@@ -1,0 +1,17 @@
+2026-12-17T01:17:54.008256+08:00
+/opt/homebrew/bin/codex
+codex-cli 0.178.0
+defer_image_generation                   under development  false
+image_generation                         stable             true
+image_generation_animation               under development  false
+schemas 499
+matched keys/values ['ImageGenerationCallResponseItem', 'ImageGenerationCallResponseItemType', 'ImageGenerationFailure', 'ImageGenerationInputImage', 'ImageGenerationThreadItem', 'ImageGenerationThreadItemType', 'ImageGenerationThreadListItem', 'ImageGenerationThreadListItemType', 'UsageLimitExceededImageGenerationFailure', 'UsageLimitExceededImageGenerationFailureType', 'imageGeneration', 'image_generation_call']
+/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex
+codex-cli 0.178.0-alpha.5
+defer_image_generation                   under development  false
+image_generation                         stable             true
+image_generation_animation               under development  false
+schemas 499
+matched keys/values ['ImageGenerationCallResponseItem', 'ImageGenerationCallResponseItemType', 'ImageGenerationFailure', 'ImageGenerationInputImage', 'ImageGenerationThreadItem', 'ImageGenerationThreadItemType', 'ImageGenerationThreadListItem', 'ImageGenerationThreadListItemType', 'UsageLimitExceededImageGenerationFailure', 'UsageLimitExceededImageGenerationFailureType', 'imageGeneration', 'image_generation_call']
+0.178.0
+{'slug': 'gpt-6.3-astra', 'input_modalities': ['text', 'image', 'audio'], 'tool_mode': 'code_mode_only', 'experimental_supported_tools': ['request_user_input_async', 'send_message_to_user_async', 'clock', 'literature_search_query', 'multi_agent_v2_in_code_mode']}

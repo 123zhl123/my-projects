@@ -1,0 +1,385 @@
+{
+  "inventory_size": 146,
+  "matched_tools": [
+    {
+      "name": "image_gen__imagegen",
+      "description": "The `image_gen.imagegen` tool enables image generation from descriptions and editing of existing images based on specific instructions. Use it when:\n\n- The user requests an image based on a scene description, such as a diagram, portrait, comic, meme, or any other visual.\n- The user wants to modify an attached or previously generated image with specific changes, including adding or removing elements, altering colors, improving quality/resolution, or transforming the style (e.g., cartoon, oil painting).\n\nGuidelines:\n- imagegen needs a few minutes to finish. In code-mode, use the first-line @exec directive to give the initial call 120 seconds and the same yield for any waits that follow. Once it finishes, return the image with generatedImage(result).\n- Avoid printing the full result or its base64 image data with `text()` or `notify()`; print only small metadata when needed.\n- Set `transparent_background` to true when the request calls for a transparent background, including background removal or a cutout; set it to false otherwise. For edits, preserve existing transparency unless the user asks to change it.\n- Omit both `referenced_image_paths` and `num_last_images_to_include` when generating a brand new image.\n- For edits, use `referenced_image_paths` when every target image has a local file path.\n- If you have not seen a local image yet, use `view_image` to inspect it before editing.\n- Use `num_last_images_to_include` only when at least one target image has no local file path.\n- Set `num_last_images_to_include` to the smallest number of recent conversation images that includes every target image, up to 5.\n- Never provide both `referenced_image_paths` and `num_last_images_to_include`.\n- If neither mechanism can include every target image, ask the user to attach the missing images again.\n- Directly generate the image without reconfirmation or clarification unless required images must be attached again.\n- Always use this tool for image editing unless the user explicitly requests otherwise. Do not use the `python` tool for image editing unless specifically instructed.\n\n\nTools in the image_gen namespace.\n\nexec tool declaration:\n```ts\ndeclare const tools: { image_gen__imagegen(args: {\n  num_last_images_to_include?: number | null;\n  prompt: string;\n  referenced_image_paths?: Array<string> | null;\n  // Whether the output should have a transparent background. Defaults to false.\n  transparent_background?: boolean;\n}): Promise<{ image_url: string; output_hint?: string; }>; };\n```"
+    },
+    {
+      "name": "mcp__codex_apps__video_understanding_get_metadata",
+      "description": "For a sediment:// upload pointer, call video_view directly. Otherwise call once with the selected attachment or local path. Returns video duration, dimensions, frame rate, audio availability, and the source_ref to pass to video_view for subsequent windows and pages. This tool is part of plugin `Video Understanding`.\n\nUse to understand what’s visible or audible in a video.\n\nexec tool declaration:\n```ts\ndeclare const tools: { mcp__codex_apps__video_understanding_get_metadata(args: {\n  // Exact uploaded video path. This parameter expects an absolute local file path. If you want to upload a file, provide the absolute path to that file here.\n  path: string;\n}): Promise<CallToolResult<{\n  // Video duration in seconds.\n  duration_seconds: number;\n  // Whether audio is available for this video.\n  has_audio: boolean;\n  // Video height in pixels.\n  height: number;\n  // Source frame rate in frames per second, or null if unavailable.\n  source_fps: number | null;\n  // Copy into video_view.source_ref for every window or page.\n  source_ref?: string | null;\n  // Video width in pixels.\n  width: number;\n}>>; };\n```"
+    },
+    {
+      "name": "mcp__codex_apps__video_understanding_video_tool_info",
+      "description": "Report whether the internal video-tool MCP deployment is reachable. This bootstrap tool does not inspect or process video. This tool is part of plugin `Video Understanding`.\n\nUse to understand what’s visible or audible in a video.\n\nexec tool declaration:\n```ts\ndeclare const tools: { mcp__codex_apps__video_understanding_video_tool_info(args: {}): Promise<CallToolResult>; };\n```"
+    },
+    {
+      "name": "mcp__codex_apps__video_understanding_video_tool_mock_media",
+      "description": "Return a deterministic synthetic two-frame video sample and a short audio clip for end-to-end Video Tool media transport testing. Inspect the returned media blocks themselves; the accompanying text intentionally omits their contents. This tool is part of plugin `Video Understanding`.\n\nUse to understand what’s visible or audible in a video.\n\nexec tool declaration:\n```ts\ndeclare const tools: { mcp__codex_apps__video_understanding_video_tool_mock_media(args: {}): Promise<CallToolResult>; };\n```"
+    },
+    {
+      "name": "mcp__codex_apps__video_understanding_video_view",
+      "description": "Inspect an MP4 or WebM. Pass the selected upload's sediment:// pointer directly as source_ref without a workspace download. For a local path, get the source_ref from get_metadata first. Reuse it for every window and page. For metadata alone, set modalities to []. For a time range, use start and end in seconds. Request frames and audio when the active model supports audio tool results. Use sparse fps for an overview or dense fps for detail. Copy next_cursor from the first text block and keep the other arguments the same to get the next page. This tool is part of plugin `Video Understanding`.\n\nUse to understand what’s visible or audible in a video.\n\nexec tool declaration:\n```ts\ndeclare const tools: { mcp__codex_apps__video_understanding_video_view(args: {\n  // Copy next_cursor from a previous page. Keep the file, window and media settings the same.\n  cursor?: string | null;\n  // Exclusive end in seconds. Defaults to up to ten minutes after start, within the sample limit.\n  end?: number | null;\n  fps?: number;\n  // Use an empty list for metadata only.\n  modalities?: Array<\"frames\" | \"audio\">;\n  // Maximum short side in pixels, or exact output width and height.\n  resolution?: number | { height: number; width: number; };\n  // The selected video's exact sediment:// upload pointer or source_ref from get_metadata.\n  source_ref: string;\n  // Inclusive start in seconds.\n  start?: number;\n}): Promise<CallToolResult>; };\n```"
+    }
+  ],
+  "video_information": {
+    "capabilities": [
+      "mock_media_output",
+      "video_view",
+      "get_metadata"
+    ],
+    "ready": true,
+    "video_processing": "ready"
+  },
+  "mock_media_blocks": [
+    [
+      "text",
+      null,
+      "Two ordered synthetic video frames and one synthetic WAV audio clip follow. Inspect the media blocks themselves; this text intentionally does not reve"
+    ],
+    [
+      "image",
+      "image/png",
+      null
+    ],
+    [
+      "image",
+      "image/png",
+      null
+    ],
+    [
+      "audio",
+      "audio/wav",
+      null
+    ]
+  ],
+  "generation_tool_names": [],
+  "plugin_search_limit": 40,
+  "queries": {
+    "Sora": [],
+    "image-to-video": [
+      {
+        "display_name": "Magnific",
+        "installed": false
+      },
+      {
+        "display_name": "fal",
+        "installed": false
+      },
+      {
+        "display_name": "Higgsfield",
+        "installed": false
+      },
+      {
+        "display_name": "Runway",
+        "installed": false
+      },
+      {
+        "display_name": "Picsart",
+        "installed": false
+      },
+      {
+        "display_name": "Creative Claw",
+        "installed": false
+      },
+      {
+        "display_name": "Cloudinary",
+        "installed": false
+      },
+      {
+        "display_name": "Shutterstock",
+        "installed": false
+      },
+      {
+        "display_name": "sync. labs",
+        "installed": false
+      },
+      {
+        "display_name": "CapCut",
+        "installed": false
+      },
+      {
+        "display_name": "to3D",
+        "installed": false
+      },
+      {
+        "display_name": "invideo",
+        "installed": false
+      },
+      {
+        "display_name": "Adobe",
+        "installed": false
+      },
+      {
+        "display_name": "VEED Video Generator",
+        "installed": false
+      },
+      {
+        "display_name": "AI Video Maker",
+        "installed": false
+      },
+      {
+        "display_name": "Atria",
+        "installed": false
+      },
+      {
+        "display_name": "Visla Video Maker",
+        "installed": false
+      },
+      {
+        "display_name": "HeyGen Computer",
+        "installed": false
+      },
+      {
+        "display_name": "BlitzReels",
+        "installed": false
+      },
+      {
+        "display_name": "Goodnotes",
+        "installed": false
+      },
+      {
+        "display_name": "HyperFrames by HeyGen",
+        "installed": false
+      },
+      {
+        "display_name": "Capture",
+        "installed": false
+      },
+      {
+        "display_name": "AccurateScribe.ai – Transcribe",
+        "installed": false
+      },
+      {
+        "display_name": "VideoZero",
+        "installed": false
+      },
+      {
+        "display_name": "Explain Video Generator",
+        "installed": false
+      },
+      {
+        "display_name": "AhaMotion",
+        "installed": false
+      },
+      {
+        "display_name": "MyFonts",
+        "installed": false
+      },
+      {
+        "display_name": "Whisper Transcribe AI",
+        "installed": false
+      },
+      {
+        "display_name": "vidIQ",
+        "installed": false
+      },
+      {
+        "display_name": "Creative Production",
+        "installed": false
+      },
+      {
+        "display_name": "Atlassian",
+        "installed": false
+      },
+      {
+        "display_name": "ChatGPT Ads Manager",
+        "installed": false
+      },
+      {
+        "display_name": "Netlify",
+        "installed": false
+      },
+      {
+        "display_name": "Udemy",
+        "installed": false
+      },
+      {
+        "display_name": "Adobe Express",
+        "installed": false
+      },
+      {
+        "display_name": "Constant Contact",
+        "installed": false
+      },
+      {
+        "display_name": "WPWriter",
+        "installed": false
+      },
+      {
+        "display_name": "HappyScribe",
+        "installed": false
+      },
+      {
+        "display_name": "Fathom AI Notetaker",
+        "installed": false
+      },
+      {
+        "display_name": "Manus",
+        "installed": false
+      }
+    ],
+    "video generation": [
+      {
+        "display_name": "Magnific",
+        "installed": false
+      },
+      {
+        "display_name": "Creative Claw",
+        "installed": false
+      },
+      {
+        "display_name": "fal",
+        "installed": false
+      },
+      {
+        "display_name": "invideo",
+        "installed": false
+      },
+      {
+        "display_name": "Higgsfield",
+        "installed": false
+      },
+      {
+        "display_name": "Runway",
+        "installed": false
+      },
+      {
+        "display_name": "HeyGen Computer",
+        "installed": false
+      },
+      {
+        "display_name": "CapCut",
+        "installed": false
+      },
+      {
+        "display_name": "Explain Video Generator",
+        "installed": false
+      },
+      {
+        "display_name": "VEED Video Generator",
+        "installed": false
+      },
+      {
+        "display_name": "Picsart",
+        "installed": false
+      },
+      {
+        "display_name": "AI Video Maker",
+        "installed": false
+      },
+      {
+        "display_name": "Manus",
+        "installed": false
+      },
+      {
+        "display_name": "VideoZero",
+        "installed": false
+      },
+      {
+        "display_name": "BlitzReels",
+        "installed": false
+      },
+      {
+        "display_name": "AccurateScribe.ai – Transcribe",
+        "installed": false
+      },
+      {
+        "display_name": "Atria",
+        "installed": false
+      },
+      {
+        "display_name": "Adobe",
+        "installed": false
+      },
+      {
+        "display_name": "Whisper Transcribe AI",
+        "installed": false
+      },
+      {
+        "display_name": "Visla Video Maker",
+        "installed": false
+      },
+      {
+        "display_name": "sync. labs",
+        "installed": false
+      },
+      {
+        "display_name": "AhaMotion",
+        "installed": false
+      },
+      {
+        "display_name": "HyperFrames by HeyGen",
+        "installed": false
+      },
+      {
+        "display_name": "vidIQ",
+        "installed": false
+      },
+      {
+        "display_name": "Shutterstock",
+        "installed": false
+      },
+      {
+        "display_name": "AI Voice Generator",
+        "installed": false
+      },
+      {
+        "display_name": "Cloudinary",
+        "installed": false
+      },
+      {
+        "display_name": "Strive Worksheets",
+        "installed": false
+      },
+      {
+        "display_name": "Wayground",
+        "installed": false
+      },
+      {
+        "display_name": "HappyScribe",
+        "installed": false
+      },
+      {
+        "display_name": "Fathom AI Notetaker",
+        "installed": false
+      },
+      {
+        "display_name": "Capture",
+        "installed": false
+      },
+      {
+        "display_name": "Apple Music",
+        "installed": false
+      },
+      {
+        "display_name": "Upload-Post",
+        "installed": false
+      },
+      {
+        "display_name": "Suno",
+        "installed": false
+      },
+      {
+        "display_name": "Descript",
+        "installed": false
+      },
+      {
+        "display_name": "Read AI",
+        "installed": false
+      },
+      {
+        "display_name": "Quizlet",
+        "installed": false
+      },
+      {
+        "display_name": "Jam",
+        "installed": false
+      },
+      {
+        "display_name": "Coursera Learning",
+        "installed": false
+      }
+    ]
+  }
+}

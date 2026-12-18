@@ -1,0 +1,15 @@
+Collecting opentimelineio
+  Downloading opentimelineio-0.18.1-cp39-cp39-macosx_11_0_arm64.whl (1.2 MB)
+Collecting scenedetect<0.7
+  Downloading scenedetect-0.6.7.1-py3-none-any.whl (130 kB)
+Collecting opencv-python-headless
+  Downloading opencv_python_headless-5.1.0.95-cp37-abi3-macosx_15_0_arm64.whl (25.8 MB)
+Collecting platformdirs
+  Downloading platformdirs-4.4.0-py3-none-any.whl (18 kB)
+Collecting tqdm
+  Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+Requirement already satisfied: numpy in ./lab/sound-env/lib/python3.9/site-packages (from scenedetect<0.7) (2.0.2)
+Collecting click<8.3.0,~=8.0
+  Downloading click-8.1.8-py3-none-any.whl (98 kB)
+Installing collected packages: tqdm, platformdirs, click, scenedetect, opentimelineio, opencv-python-headless
+Successfully installed click-8.1.8 opencv-python-headless-5.1.0.95 opentimelineio-0.18.1 platformdirs-4.4.0 scenedetect-0.6.7.1 tqdm-4.70.1

@@ -1,0 +1,13 @@
+build/
+__pycache__/
+*.pyc
+.DS_Store
+runtime/
+node_modules/
+orca/node_modules/
+orca/out/
+orca/dist/
+orca/.cache/
+
+.playwright-cli/
+output/playwright/

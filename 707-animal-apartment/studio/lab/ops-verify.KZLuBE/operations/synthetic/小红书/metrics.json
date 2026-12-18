@@ -1,0 +1,26 @@
+[
+  {
+    "row": 2,
+    "raw": {
+      "account_alias": "合成",
+      "source": "合成",
+      "completion_rate": "42%",
+      "scope": "累计",
+      "observed_at": "2026-12-01T12:00:00+08:00",
+      "views": "100",
+      "age_hours": "24",
+      "platform_definition": "合成按播放计完播",
+      "post_id": "001",
+      "duration_s": "123",
+      "denominator": "播放次数",
+      "start_h": "0",
+      "version": "等电梯-plan",
+      "platform": "小红书"
+    },
+    "group": "120至不足180秒",
+    "derived": {
+      "completion_rate": 0.42
+    },
+    "events": []
+  }
+]

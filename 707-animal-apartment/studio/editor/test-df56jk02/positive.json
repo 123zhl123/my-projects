@@ -1,0 +1,43 @@
+{
+  "path": "/Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/test-df56jk02/TECH_ONLY.mp4",
+  "sha256": "c88d8e3c644039785545cdd7f3f9a9c6fe92056f51a274ded1685575190a1048",
+  "size": [
+    360,
+    640
+  ],
+  "expected": [
+    360,
+    640
+  ],
+  "video": "h264",
+  "audio": "aac",
+  "fps": "30/1",
+  "freeze": [],
+  "black": [],
+  "repeat": [],
+  "frames": 90,
+  "visual_sha256": "7f36164f917eb97b54da51e065a6c5185ea441a4a34f06a7f1bbcf13357aef72",
+  "LUFS": "-15.75",
+  "dBTP": "-12.04",
+  "bounds": [
+    [
+      "0.000000",
+      "3.000000"
+    ],
+    [
+      "0.000000",
+      "3.000000"
+    ]
+  ],
+  "errors": [],
+  "cut_MAE": {
+    "0": [
+      0.03993055555555555,
+      0.052083333333333336
+    ],
+    "1": [
+      0.029513888888888888,
+      0.06597222222222222
+    ]
+  }
+}

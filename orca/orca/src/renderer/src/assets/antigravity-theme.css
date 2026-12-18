@@ -1,0 +1,147 @@
+/* 反重力 · 黑曜 (Antigravity Obsidian): the tones its public plugin tokens can't reach.
+   Active only while that bundled dark app theme paints (document-theme.ts sets data-app-theme);
+   built-in light/dark and every other theme never match these selectors. */
+.dark[data-app-theme='plugin:stablyai.orca-antigravity-theme/antigravity-obsidian'] {
+  --ag-gold: #f2c65b;
+  --ag-gold-soft: rgb(242 198 91 / 0.12);
+  --ag-hover: #151517;
+  --ag-active: #1b1b1d;
+  --ag-border: rgb(255 255 255 / 0.06);
+  --ag-border-strong: rgb(255 255 255 / 0.1);
+  --ag-active-bar: linear-gradient(var(--ag-gold), var(--ag-gold));
+
+  /* Chat sits on the obsidian canvas itself; code blocks, bubbles and the composer step up from it. */
+  --chat-canvas-mix: 0%;
+  --chat-sheet-mix: 2.5%;
+  --chat-composer-mix: 0%;
+  --chat-composer-base: #16181d;
+  --chat-composer-border-mix: 8%;
+  --chat-user-border-mix: 6%;
+  --chat-inline-code-border-mix: 7%;
+
+  /* Status hues sampled from the Antigravity client; warm gold marks work in progress. */
+  --agent-working: var(--ag-gold);
+  --workspace-status-progress: var(--ag-gold);
+  --status-success: #5fbf8a;
+  --status-warning: #e3a54b;
+  --callout-note: #7aa2e8;
+  --unread: #7aa2e8;
+  --annotation-highlight: var(--ag-gold);
+  --worktree-sidebar-section-divider: var(--ag-border-strong);
+  --terminal-pane-locate: #7aa2e8;
+
+  --notice-shadow:
+    0 18px 48px rgb(0 0 0 / 0.55), 0 4px 12px rgb(0 0 0 / 0.35),
+    inset 0 1px 0 rgb(255 255 255 / 0.06);
+  --bot-home-banner-shadow:
+    0 0 0 1px var(--ag-border), 0 1px 2px rgb(0 0 0 / 0.3), 0 4px 14px rgb(0 0 0 / 0.35);
+}
+
+/* Status hues also hold when a chat explicitly pins data-native-chat-scheme='dark'. */
+.dark[data-app-theme='plugin:stablyai.orca-antigravity-theme/antigravity-obsidian']
+  .native-chat-appearance[data-native-chat-scheme='dark'] {
+  --chat-sheet-mix: 2.5%;
+  --status-success: #5fbf8a;
+  --status-warning: #e3a54b;
+  --callout-note: #7aa2e8;
+}
+
+/* Narrow app rail: hover tint and the active tool's selected tile with a warm-gold edge. */
+.dark[data-app-theme='plugin:stablyai.orca-antigravity-theme/antigravity-obsidian']
+  [data-app-rail-item]:not([aria-current='page']):hover {
+  background-color: var(--ag-hover);
+  color: #ecebea;
+}
+
+.dark[data-app-theme='plugin:stablyai.orca-antigravity-theme/antigravity-obsidian']
+  [data-app-rail-item][aria-current='page'] {
+  background-color: var(--ag-active);
+  background-image: var(--ag-active-bar);
+  background-repeat: no-repeat;
+  background-size: 3px 40%;
+  background-position: 0 50%;
+  color: #fafaf9;
+}
+
+/* Current conversation rows in the Bot / group directories. */
+.dark[data-app-theme='plugin:stablyai.orca-antigravity-theme/antigravity-obsidian']
+  :is([data-bot-group-room-id], [data-bot-sidebar-chat])[data-current='true'] {
+  background-color: var(--ag-active);
+  background-image: var(--ag-active-bar);
+  background-repeat: no-repeat;
+  background-size: 3px calc(100% - 14px);
+  background-position: 2px 50%;
+  box-shadow: inset 0 0 0 1px var(--ag-border);
+  color: #fafaf9;
+}
+
+.dark[data-app-theme='plugin:stablyai.orca-antigravity-theme/antigravity-obsidian']
+  .sidebar-directory-label {
+  background: color-mix(in srgb, var(--sidebar-foreground) 4.5%, var(--sidebar));
+}
+
+.dark[data-app-theme='plugin:stablyai.orca-antigravity-theme/antigravity-obsidian']
+  .sidebar-directory-label:hover {
+  background: var(--ag-hover);
+}
+
+/* Open workspace / agent card in the worktree sidebar. */
+.dark[data-app-theme='plugin:stablyai.orca-antigravity-theme/antigravity-obsidian']
+  :is(
+    [data-worktree-family-segment='primary'],
+    [data-worktree-card-surface][data-worktree-card-active='primary']
+  ) {
+  background-image: var(--ag-active-bar);
+  background-repeat: no-repeat;
+  background-size: 3px calc(100% - 14px);
+  background-position: 2px 50%;
+  box-shadow: none;
+}
+
+/* Active top tab of a Bot chat: warm-gold underline instead of the neutral one. */
+.dark[data-app-theme='plugin:stablyai.orca-antigravity-theme/antigravity-obsidian']
+  .bot-top-tab-active::after {
+  background: var(--ag-gold);
+}
+
+.dark[data-app-theme='plugin:stablyai.orca-antigravity-theme/antigravity-obsidian']
+  [data-bot-chat-tabs]
+  [data-testid='sortable-tab'][data-active='true'] {
+  border-color: var(--ag-border-strong);
+}
+
+/* Current-item edge bars (mail list and similar lists) turn warm gold. */
+.dark[data-app-theme='plugin:stablyai.orca-antigravity-theme/antigravity-obsidian']
+  .before\:bg-foreground[data-current='true']::before {
+  background-color: var(--ag-gold);
+}
+
+/* Pressed filter chips paint the selected tile instead of an inverted near-white block. */
+.dark[data-app-theme='plugin:stablyai.orca-antigravity-theme/antigravity-obsidian']
+  [aria-pressed='true'].bg-foreground.text-background {
+  background-color: var(--ag-active);
+  color: #fafaf9;
+  box-shadow: inset 0 0 0 1px var(--ag-border-strong);
+}
+
+/* Floating chat composer: warm-gold focus outline kept inset so contain:paint never clips it. */
+.dark[data-app-theme='plugin:stablyai.orca-antigravity-theme/antigravity-obsidian']
+  .native-chat-composer-card:focus-within {
+  border-color: color-mix(in srgb, var(--ag-gold) 45%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ag-gold) 16%, transparent);
+}
+
+/* Chat code blocks: a raised language header over the darker code body, as in the Antigravity client. */
+.dark[data-app-theme='plugin:stablyai.orca-antigravity-theme/antigravity-obsidian']
+  [data-native-chat-code-block]
+  > div:first-child:has(> [data-code-language]) {
+  background-color: #16151a;
+  border-bottom: 1px solid var(--ag-border);
+}
+
+.dark[data-app-theme='plugin:stablyai.orca-antigravity-theme/antigravity-obsidian']
+  [data-native-chat-code-block]
+  > div:first-child:has(> [data-code-language])
+  + pre[data-native-chat-code-content] {
+  padding-top: 0.625rem;
+}

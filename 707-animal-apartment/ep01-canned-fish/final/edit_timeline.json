@@ -1,0 +1,226 @@
+{
+  "total_duration": 69.625,
+  "segments": [
+    {
+      "name": "S01_hide_sit",
+      "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S01_hide_sit.mp4",
+      "wav": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S01_hide_sit.wav",
+      "t_start": 0.0,
+      "t_end": 8.417,
+      "duration": 8.417,
+      "env_gain": 0.28
+    },
+    {
+      "name": "S02_cat_enter",
+      "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S02_cat_enter.mp4",
+      "wav": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S02_cat_enter.wav",
+      "t_start": 8.417,
+      "t_end": 17.042,
+      "duration": 8.625,
+      "env_gain": 0.28
+    },
+    {
+      "name": "S03_dog_brag",
+      "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S03_dog_brag.mp4",
+      "wav": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S03_dog_brag.wav",
+      "t_start": 17.042,
+      "t_end": 25.667,
+      "duration": 8.625,
+      "env_gain": 0.15
+    },
+    {
+      "name": "S04_balcony_lock",
+      "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S04_balcony_lock.mp4",
+      "wav": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S04_balcony_lock.wav",
+      "t_start": 25.667,
+      "t_end": 28.167,
+      "duration": 2.5,
+      "env_gain": 0.0
+    },
+    {
+      "name": "S05_cat_prowl",
+      "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S05_cat_prowl.mp4",
+      "wav": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S05_cat_prowl.wav",
+      "t_start": 28.167,
+      "t_end": 34.792,
+      "duration": 6.625,
+      "env_gain": 0.22
+    },
+    {
+      "name": "S06_clue_tab",
+      "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S06_clue_tab.mp4",
+      "wav": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S06_clue_tab.wav",
+      "t_start": 34.792,
+      "t_end": 36.042,
+      "duration": 1.25,
+      "env_gain": 0.0
+    },
+    {
+      "name": "S07_clue_fish",
+      "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S07_clue_fish.mp4",
+      "wav": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S07_clue_fish.wav",
+      "t_start": 36.042,
+      "t_end": 37.375,
+      "duration": 1.333,
+      "env_gain": 0.0
+    },
+    {
+      "name": "S08a_slap_pillow",
+      "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S08a_slap_pillow.mp4",
+      "wav": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S08a_slap_pillow.wav",
+      "t_start": 37.375,
+      "t_end": 38.833,
+      "duration": 1.458,
+      "env_gain": 0.35
+    },
+    {
+      "name": "S08b_jump_table",
+      "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S08b_jump_table.mp4",
+      "wav": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S08b_jump_table.wav",
+      "t_start": 38.833,
+      "t_end": 43.667,
+      "duration": 4.833,
+      "env_gain": 0.3
+    },
+    {
+      "name": "S09a_high_judge",
+      "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S09a_high_judge.mp4",
+      "wav": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S09a_high_judge.wav",
+      "t_start": 43.667,
+      "t_end": 46.875,
+      "duration": 3.208,
+      "env_gain": 0.18
+    },
+    {
+      "name": "S09b_dog_escape",
+      "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S09b_dog_escape.mp4",
+      "wav": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S09b_dog_escape.wav",
+      "t_start": 46.875,
+      "t_end": 51.875,
+      "duration": 5.0,
+      "env_gain": 0.38
+    },
+    {
+      "name": "S10a_door_block",
+      "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S10a_door_block.mp4",
+      "wav": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S10a_door_block.wav",
+      "t_start": 51.875,
+      "t_end": 57.542,
+      "duration": 5.667,
+      "env_gain": 0.1
+    },
+    {
+      "name": "S10b_freeze_shock",
+      "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S10b_freeze_shock.mp4",
+      "wav": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S10b_freeze_shock.wav",
+      "t_start": 57.542,
+      "t_end": 58.792,
+      "duration": 1.25,
+      "env_gain": 0.0
+    },
+    {
+      "name": "S10c_toilet_dash",
+      "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S10c_toilet_dash.mp4",
+      "wav": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S10c_toilet_dash.wav",
+      "t_start": 58.792,
+      "t_end": 62.625,
+      "duration": 3.833,
+      "env_gain": 0.42
+    },
+    {
+      "name": "S11_cat_queen",
+      "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S11_cat_queen.mp4",
+      "wav": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/build_tmp/S11_cat_queen.wav",
+      "t_start": 62.625,
+      "t_end": 69.625,
+      "duration": 7.0,
+      "env_gain": 0.25
+    }
+  ],
+  "subtitles": [
+    {
+      "id": "L01_dog_os",
+      "speaker": "dog",
+      "text": "【内心OS】稳住…只要我不尴尬，尴尬的就是罐头",
+      "t_start": 5.15,
+      "t_end": 8.266
+    },
+    {
+      "id": "L02_cat_ask",
+      "speaker": "cat",
+      "text": "我茶几上那盒三百八的蓝鳍金枪鱼呢？",
+      "t_start": 13.867,
+      "t_end": 16.859
+    },
+    {
+      "id": "L03_dog_brag_a",
+      "speaker": "dog",
+      "text": "菲姐别提了！咱家进大盗了！身高八尺野猫破窗而入！",
+      "t_start": 17.192,
+      "t_end": 21.756
+    },
+    {
+      "id": "L03_dog_brag_b",
+      "speaker": "dog",
+      "text": "我大战三百回合，还是没护住你的鱼！",
+      "t_start": 21.776,
+      "t_end": 25.644
+    },
+    {
+      "id": "L04_cat_oh",
+      "speaker": "cat",
+      "text": "哦？破窗而入？",
+      "t_start": 26.117,
+      "t_end": 28.043
+    },
+    {
+      "id": "L05_dog_lie",
+      "speaker": "dog",
+      "text": "那贼会缩骨功，从门缝挤进来的！临走还报号说他叫——张三！",
+      "t_start": 28.417,
+      "t_end": 33.122
+    },
+    {
+      "id": "L06_cat_expose_a",
+      "speaker": "cat",
+      "text": "好一个缩骨功张三——偷完鱼把空盒藏你屁股底下？",
+      "t_start": 39.883,
+      "t_end": 43.251
+    },
+    {
+      "id": "L06_cat_expose_b",
+      "speaker": "cat",
+      "text": "还顺手给你领巾抹块鱼肉当小费？",
+      "t_start": 43.271,
+      "t_end": 46.899
+    },
+    {
+      "id": "L07_dog_run",
+      "speaker": "dog",
+      "text": "卧槽！这贼竟然嫁祸于我！菲姐你别动，我现在就下楼追凶！",
+      "t_start": 47.025,
+      "t_end": 51.573
+    },
+    {
+      "id": "L08_cat_expired",
+      "speaker": "cat",
+      "text": "不用追了。那罐头上周过期了，我本来明天拿去喂流浪狗的。",
+      "t_start": 51.975,
+      "t_end": 57.321
+    },
+    {
+      "id": "L09_dog_toilet",
+      "speaker": "dog",
+      "text": "菲姐——！！厕所卷纸还有吗——！！",
+      "t_start": 59.342,
+      "t_end": 61.544
+    },
+    {
+      "id": "L10_cat_ending",
+      "speaker": "cat",
+      "text": "其实没过期，我逗他的。——不过，下个月伙食费归我管了。",
+      "t_start": 62.975,
+      "t_end": 67.795
+    }
+  ]
+}

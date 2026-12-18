@@ -1,0 +1,4 @@
+shot_id,take_id,source_path,source_sha256,in_frame,out_frame,review
+S02,tech,/Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/section-ourxkbst/TECH_SOURCE.mp4,50085b6860f57d401d7548452f40d0ff4021e5bc77da895bcfa8bbe7c91b406f,26,97,use
+S03,tech,/Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/section-ourxkbst/TECH_SOURCE.mp4,50085b6860f57d401d7548452f40d0ff4021e5bc77da895bcfa8bbe7c91b406f,97,158,use
+S04,tech,/Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/section-ourxkbst/TECH_SOURCE.mp4,50085b6860f57d401d7548452f40d0ff4021e5bc77da895bcfa8bbe7c91b406f,158,273,use

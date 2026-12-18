@@ -1,0 +1,38 @@
+# System & workspace temp
+.DS_Store
+.orca-gemini-spool/
+
+# Python / Node environments & caches
+.venv/
+sound-env/
+__pycache__/
+*.pyc
+.cache/
+.hf/
+node_modules/
+
+# Large model weights & archives (>100MB or downloadable weights)
+*.safetensors
+*.safetensors.*
+*.gguf
+*.gguf.*
+*.onnx
+*.tar.bz2
+*.zip
+707-animal-apartment/studio/lab/kokoro-multi-lang-v1_1/
+
+# Large intermediate render caches (final deliverables are kept in ep01-canned-fish/final and studio/delivery/707-v3)
+707-animal-apartment/ep01-canned-fish/build_tmp/
+707-animal-apartment/studio/local-media/actA/
+707-animal-apartment/studio/local-media/actB/
+707-animal-apartment/studio/local-media/second/
+707-animal-apartment/studio/screening/rebuild.*/
+707-animal-apartment/studio/screening/v1/
+707-animal-apartment/studio/screening/v2/
+707-animal-apartment/studio/screening/v3/
+707-animal-apartment/studio/screening/sound01/
+707-animal-apartment/studio/screening/sound02/
+707-animal-apartment/studio/screening/preview-*/
+707-animal-apartment/studio/soundstage/v1/
+707-animal-apartment/studio/soundstage/v2/
+707-animal-apartment/studio/soundstage/check-delay/

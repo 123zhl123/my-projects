@@ -1,0 +1,52 @@
+{
+  "path": "/Users/zhouhongli/my-projects/707-animal-apartment/studio/lab/editcheck/calibration-only.mp4",
+  "sha256": "4602d11d3b21c90fc6d39860b5ad76a208e2099069781d5db778740b0e524556",
+  "size": [
+    360,
+    640
+  ],
+  "expected": [
+    360,
+    640
+  ],
+  "video": "h264",
+  "audio": "aac",
+  "fps": "30/1",
+  "freeze": [
+    [
+      0,
+      26
+    ],
+    [
+      97,
+      158
+    ],
+    [
+      273,
+      327
+    ]
+  ],
+  "black": [],
+  "repeat": [
+    97,
+    112
+  ],
+  "frames": 327,
+  "visual_sha256": "82ee2f1fb5b27b05db12eb1b6d99275b2c1f1b9bec5447115c556ac38cb07ad7",
+  "LUFS": "-17.47",
+  "dBTP": "-1.82",
+  "bounds": [
+    [
+      "0.000000",
+      "10.900000"
+    ],
+    [
+      "0.000000",
+      "10.900000"
+    ]
+  ],
+  "errors": [
+    "freeze",
+    "repeat"
+  ]
+}

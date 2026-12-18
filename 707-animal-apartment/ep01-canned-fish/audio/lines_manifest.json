@@ -1,0 +1,122 @@
+[
+  {
+    "id": "L01_dog_os",
+    "speaker": "dog",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+16%",
+    "pitch": "-4Hz",
+    "text": "稳住！只要我不尴尬，尴尬的就是罐头。",
+    "subtitle": "【内心OS】稳住…只要我不尴尬，尴尬的就是罐头",
+    "effect": "whisper_os",
+    "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/audio/lines/L01_dog_os.wav",
+    "duration": 3.116
+  },
+  {
+    "id": "L02_cat_ask",
+    "speaker": "cat",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+4%",
+    "pitch": "-10Hz",
+    "text": "我茶几上那盒三百八的蓝鳍金枪鱼呢？",
+    "subtitle": "我茶几上那盒三百八的蓝鳍金枪鱼呢？",
+    "effect": "clean",
+    "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/audio/lines/L02_cat_ask.wav",
+    "duration": 2.992
+  },
+  {
+    "id": "L03_dog_brag",
+    "speaker": "dog",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+22%",
+    "pitch": "+6Hz",
+    "text": "哎呀菲姐别提了！咱家进大盗了！一只身高八尺的悍匪野猫从阳台破窗而入，我大战三百回合还是没护住！",
+    "subtitle": "菲姐别提了！身高八尺的悍匪野猫从阳台破窗而入，我大战三百回合没护住！",
+    "effect": "clean",
+    "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/audio/lines/L03_dog_brag.wav",
+    "duration": 8.452
+  },
+  {
+    "id": "L04_cat_oh",
+    "speaker": "cat",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-6%",
+    "pitch": "-12Hz",
+    "text": "哦？破窗而入？",
+    "subtitle": "哦？破窗而入？",
+    "effect": "clean",
+    "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/audio/lines/L04_cat_oh.wav",
+    "duration": 1.926
+  },
+  {
+    "id": "L05_dog_lie",
+    "speaker": "dog",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%",
+    "pitch": "+10Hz",
+    "text": "那贼会缩骨功，从门缝挤进来的！临走还报号说他叫，张三！",
+    "subtitle": "那贼会缩骨功，从门缝挤进来的！临走还报号说他叫——张三！",
+    "effect": "clean",
+    "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/audio/lines/L05_dog_lie.wav",
+    "duration": 4.705
+  },
+  {
+    "id": "L06_cat_expose",
+    "speaker": "cat",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+6%",
+    "pitch": "-10Hz",
+    "text": "好一个缩骨功张三。偷完鱼把空盒藏你屁股底下，还顺手给你领巾抹块鱼肉当小费？",
+    "subtitle": "好一个缩骨功张三——空盒藏你屁股下，还顺手给你领巾抹块鱼肉当小费？",
+    "effect": "clean",
+    "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/audio/lines/L06_cat_expose.wav",
+    "duration": 7.016
+  },
+  {
+    "id": "L07_dog_run",
+    "speaker": "dog",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+26%",
+    "pitch": "+14Hz",
+    "text": "卧槽！这贼竟然嫁祸于我！菲姐你别动，我现在就下楼追凶！",
+    "subtitle": "卧槽！这贼竟然嫁祸于我！菲姐你别动，我现在就下楼追凶！",
+    "effect": "clean",
+    "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/audio/lines/L07_dog_run.wav",
+    "duration": 4.548
+  },
+  {
+    "id": "L08_cat_expired",
+    "speaker": "cat",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+2%",
+    "pitch": "-10Hz",
+    "text": "不用追了。那罐头上周过期了，我本来明天拿去喂流浪狗的。",
+    "subtitle": "不用追了。那罐头上周过期了，我本来明天拿去喂流浪狗的。",
+    "effect": "clean",
+    "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/audio/lines/L08_cat_expired.wav",
+    "duration": 5.346
+  },
+  {
+    "id": "L09_dog_toilet",
+    "speaker": "dog",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+18%",
+    "pitch": "+22Hz",
+    "text": "菲姐！厕所卷纸还有吗！",
+    "subtitle": "菲姐——！！厕所卷纸还有吗——！！",
+    "effect": "distant_hallway",
+    "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/audio/lines/L09_dog_toilet.wav",
+    "duration": 2.202
+  },
+  {
+    "id": "L10_cat_ending",
+    "speaker": "cat",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+4%",
+    "pitch": "-8Hz",
+    "text": "其实没过期，我逗他的。不过，下个月伙食费归我管了。",
+    "subtitle": "其实没过期，我逗他的。——不过，下个月伙食费归我管了。",
+    "effect": "clean",
+    "file": "/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/audio/lines/L10_cat_ending.wav",
+    "duration": 4.82
+  }
+]

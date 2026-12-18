@@ -1,0 +1,38 @@
+/Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/test-uvg30_wk
+PASS ['1/a overlapping source frames', '0/b short', '0/c freeze/black/repeat', '0/d hash mismatch']
+/Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/dub-l9ocv40n
+cached 25 / 25
+/Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/dub-m9ne4hvk
+cached 25 / 25
+/Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/validate-skxjn0ns
+3690 {'count': 25, 'master_sha256': 'c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c', 'LUFS': '-17.30', 'dBTP': '-2.00'} ['missing 36 shots']
+/Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/final-e4d9iehd
+3690 {'count': 25, 'master_sha256': 'c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c', 'LUFS': '-17.30', 'dBTP': '-2.00'} ['missing approved stem dialogue', 'missing approved stem room', 'missing approved stem foley', 'missing approved stem music', 'missing 36 shots']
+PASS 3690 frames / 25 cues / 36 missing / final blocked / 25 cache hits
+fixture /Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/section-ourxkbst
+three /Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/preview-o3k7aefl
+247 {'count': 25, 'master_sha256': 'c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c', 'LUFS': '-17.30', 'dBTP': '-2.00'} []
+ 
+missing /Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/preview-quydtu6a
+247 {'count': 25, 'master_sha256': 'c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c', 'LUFS': '-17.30', 'dBTP': '-2.00'} ['missing 1 shots']
+ 
+overlap /Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/preview-gqy3zdqx
+247 {'count': 25, 'master_sha256': 'c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c', 'LUFS': '-17.30', 'dBTP': '-2.00'} ['S03/tech overlapping source frames', 'missing 1 shots']
+ 
+head /Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/preview-269d7qum
+176 {'count': 25, 'master_sha256': 'c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c', 'LUFS': '-17.30', 'dBTP': '-2.00'} []
+ 
+tail /Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/preview-0_fny2lz
+71 {'count': 25, 'master_sha256': 'c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c', 'LUFS': '-17.30', 'dBTP': '-2.00'} []
+ 
+handles /Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/preview-nrwnzp0v
+135 {'count': 25, 'master_sha256': 'c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c', 'LUFS': '-17.30', 'dBTP': '-2.00'} []
+ 
+Traceback (most recent call last):
+  File "/Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/verify.py", line 58, in <module>
+    q,_=trial("formal",[],["final","--no-music"],False)
+  File "/Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/verify.py", line 25, in trial
+    table(path,records)
+  File "/Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/edit.py", line 23, in table
+    w=csv.DictWriter(f,fieldnames=list(data[0]))
+IndexError: list index out of range

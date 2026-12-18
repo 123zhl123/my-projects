@@ -1,0 +1,22 @@
+{
+  "name": "codex-requirement-workbench",
+  "version": "0.2.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/workbench.mjs dev",
+    "build": "node scripts/workbench.mjs build",
+    "install:app": "python3 scripts/install_app.py",
+    "signing:status": "python3 scripts/setup_local_signing.py --status",
+    "signing:setup": "python3 scripts/setup_local_signing.py",
+    "update:fast": "python3 scripts/fast_update.py",
+    "update:fast:detached": "python3 scripts/fast_update.py --detached-swap",
+    "update:main": "python3 scripts/fast_update.py --only main",
+    "update:renderer": "python3 scripts/fast_update.py --only renderer",
+    "update:cli": "python3 scripts/fast_update.py --only cli --link-source",
+    "update:cli:restore": "python3 scripts/fast_update.py --restore-packaged",
+    "cli:status": "python3 scripts/fast_update.py --cli-status",
+    "start": "node scripts/workbench.mjs start",
+    "check": "node scripts/workbench.mjs check",
+    "source:verify": "python3 -B scripts/verify_orca.py"
+  }
+}

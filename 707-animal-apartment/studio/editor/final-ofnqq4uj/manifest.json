@@ -1,0 +1,82 @@
+{
+  "mode": "final",
+  "frames": 3690,
+  "missing": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20",
+    "S21",
+    "S22",
+    "S23",
+    "S24",
+    "S25",
+    "S26",
+    "S27",
+    "S28",
+    "S29",
+    "S30",
+    "S31",
+    "S32",
+    "S33",
+    "S34",
+    "S35",
+    "S36"
+  ],
+  "errors": [
+    "missing approved stem dialogue",
+    "missing approved stem room",
+    "missing approved stem foley",
+    "missing approved stem music",
+    "missing 36 shots"
+  ],
+  "dialogue": {
+    "count": 25,
+    "master_sha256": "c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c",
+    "LUFS": "-17.30",
+    "dBTP": "-2.00"
+  },
+  "stems": {
+    "dialogue": {
+      "path": "/Users/zhouhongli/my-projects/707-animal-apartment/studio/lab/table-read-v2.wav",
+      "sha256": "c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c"
+    },
+    "room": null,
+    "foley": null,
+    "music": null
+  },
+  "manual": [
+    "逐镜动作与轴线、穿帮和近似重复",
+    "口型、拟音接触点与首尾听感",
+    "外挂中文字幕字体、手机安全区和断行",
+    "音画授权、真人审听与发布审批"
+  ],
+  "section": null,
+  "size": [
+    1080,
+    1920
+  ],
+  "music": "undecided",
+  "inputs": {
+    "/Users/zhouhongli/my-projects/707-animal-apartment/studio/preprod/shotplan.csv": "651105dd2316232390d7a4dba3d37f3821bf3f438db309d1aa78c2c71b5a8367",
+    "/Users/zhouhongli/my-projects/707-animal-apartment/studio/preprod/lines-v2.csv": "774351b0c1bdf0804923d70a0a91f39771f8e2b02c21884b69c726fd27eddbd9",
+    "/Users/zhouhongli/my-projects/707-animal-apartment/studio/preprod/lines-v2.srt": "c5432647f980d06bf28f4b8afda4af75a5074a259587d7a6ebd546f9d492bd40",
+    "/Users/zhouhongli/my-projects/707-animal-apartment/studio/preprod/takes-template.csv": "a3806e031fd73d71ed47f7b67306d2f6d235a10c62a41694dbbb3d8b9c8aef71"
+  }
+}

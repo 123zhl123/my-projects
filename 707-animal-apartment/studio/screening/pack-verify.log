@@ -1,0 +1,13 @@
+review and report local links 72
+delivery/707-studio-v3.zip 62 90357068 b92e3cb0652145db7d4270636f1dc62318ac6a5d3790663cf7df119d767e8339
+delivery/707-edit-v3.zip 225 85635062 c28328840776ba02f3f7144100414a9acc212d0395de094f093c19566275f7b2
+review and report local links 72
+Extracted project: 54/54 clips present and in bounds
+/private/var/folders/4_/fw1f0q856410ft6mglcrcr980000gn/T/707-check-pnkkkwxn/707-edit/studio/screening/rebuild.32lreMzP
+{'rate': 48000, 'frames': 3690, 'samples': 5904000, 'events': 146, 'source': 'lab/table-read-v2.wav', 'music': False, 'files': {'room.wav': {'sha256': 'f6cf9672272f3a1427754b473b28b586aea96aa0ebebf2d6b1038d0498ef498e', 'peak': -33.84}, 'foley.wav': {'sha256': 'b489e8a216c0a9de39dfea5a9851d49730f637f96ec50d36ee3ead9fcf821fac', 'peak': -10.5}, 'mix.wav': {'sha256': 'cb59b3a7ddd5652506e804648a87f4d73d5ab318e3742aede95f4a9b1d784ff3', 'peak': -1.87}}, 'edits': {'mute': ['FX004', 'FX005', 'FX006', 'FX009', 'FX031', 'FX032', 'FX037', 'FX038', 'FX039', 'FX109', 'FX133', 'FX134', 'FX144', 'FX146'], 'gain_db': {'FX002': -1.5, 'FX003': -4, 'FX004': -3, 'FX050': 1, 'FX054': -4, 'FX090': 2, 'FX091': 2, 'FX104': 3, 'FX105': 3, 'FX106': 3, 'FX107': 3, 'FX150': 2.5, 'FX151': 2.5, 'FX152': 2.5, 'FX160': 1.5}}, 'mix.wav': {'LUFS': -17.6, 'dBTP': -1.9}, '707-radio.m4a': {'LUFS': -17.6, 'dBTP': -1.9}}
+peak 0.7484876394271851
+segments 50 duration 123.0 source frames used 2960
+screening/v3/707-trial.mp4
+22 0.833333
+{'movie_sha256': '4b3afaeb83c11ca68ae5a77e21de524bb86faa6ebcda26640ff662d78bd00fac', 'duration': 123, 'frames': 3690, 'segments': 50, 'used_sources': 47, 'select_s': 84.367, 'provisional_s': 38.633, 'temp_segments': 18, 'holds': 22, 'hold_sum_s': 13.37, 'longest_hold_s': 0.833, 'black_spans_ge_200ms': 0, 'LUFS': -18.5, 'dBTP': -2.5, 'corr_AAC_PCM': np.float64(0.999985), 'source_count': 73, 'source_s': 220.375, 'encode_s': 852.681, 'render_s': 2689.318, 'currency': 'CNY', 'incremental_local_inference_fee': 0}
+screening/v3/707-trial.mp4: OK

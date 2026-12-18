@@ -1,0 +1,23 @@
+{
+  "manifestVersion": 2,
+  "id": "orca-antigravity-theme",
+  "publisher": "stablyai",
+  "name": "反重力主题 Antigravity Themes",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "反重力客户端风格的黑曜暗色主题：深炭黑分层、6% 白描边与暖金选中强调。",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.245"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "antigravity-obsidian",
+        "title": "反重力 · 黑曜 Antigravity Obsidian",
+        "path": "themes/antigravity-obsidian.json"
+      }
+    ]
+  },
+  "capabilities": []
+}

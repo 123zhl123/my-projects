@@ -1,0 +1,34 @@
+/Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/test-6mr8i7iw
+PASS ['1/a overlapping source frames', '0/b short', '0/c freeze/black/repeat', '0/d hash mismatch']
+/Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/dub-s9r9k7za
+cached 25 / 25
+/Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/dub-e7mg6dh9
+cached 25 / 25
+/Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/validate-80_ktuvr
+3690 {'count': 25, 'master_sha256': 'c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c', 'LUFS': '-17.30', 'dBTP': '-2.00'} ['missing 36 shots']
+/Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/final-ofnqq4uj
+3690 {'count': 25, 'master_sha256': 'c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c', 'LUFS': '-17.30', 'dBTP': '-2.00'} ['missing approved stem dialogue', 'missing approved stem room', 'missing approved stem foley', 'missing approved stem music', 'missing 36 shots']
+PASS 3690 frames / 25 cues / 36 missing / final blocked / 25 cache hits
+fixture /Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/section-ponsqw_n
+three /Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/preview-f4rh0tld
+247 {'count': 25, 'master_sha256': 'c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c', 'LUFS': '-17.30', 'dBTP': '-2.00'} []
+ 
+missing /Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/preview-v937hkfw
+247 {'count': 25, 'master_sha256': 'c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c', 'LUFS': '-17.30', 'dBTP': '-2.00'} ['missing 1 shots']
+ 
+overlap /Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/preview-175mcupj
+247 {'count': 25, 'master_sha256': 'c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c', 'LUFS': '-17.30', 'dBTP': '-2.00'} ['S03/tech overlapping source frames', 'missing 1 shots']
+ 
+head /Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/preview-_ytafjbj
+176 {'count': 25, 'master_sha256': 'c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c', 'LUFS': '-17.30', 'dBTP': '-2.00'} []
+ 
+tail /Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/preview-li69x2lj
+71 {'count': 25, 'master_sha256': 'c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c', 'LUFS': '-17.30', 'dBTP': '-2.00'} []
+ 
+handles /Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/preview-0csude41
+135 {'count': 25, 'master_sha256': 'c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c', 'LUFS': '-17.30', 'dBTP': '-2.00'} []
+ 
+formal /Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/final-i7tn4mbi
+3690 {'count': 25, 'master_sha256': 'c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c', 'LUFS': '-17.30', 'dBTP': '-2.00'} ['missing approved stem dialogue', 'missing approved stem room', 'missing approved stem foley', 'S02 upscale', 'S03 upscale', 'S04 upscale', 'missing 33 shots']
+ 
+PASS section /Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/section-ponsqw_n

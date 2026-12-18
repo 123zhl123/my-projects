@@ -1,0 +1,11 @@
+/Users/zhouhongli/my-projects/707-animal-apartment/studio/screening/rebuild.kzvWujbF
+{'rate': 48000, 'frames': 3690, 'samples': 5904000, 'events': 146, 'source': 'lab/table-read-v2.wav', 'music': False, 'files': {'room.wav': {'sha256': 'f6cf9672272f3a1427754b473b28b586aea96aa0ebebf2d6b1038d0498ef498e', 'peak': -33.84}, 'foley.wav': {'sha256': 'b489e8a216c0a9de39dfea5a9851d49730f637f96ec50d36ee3ead9fcf821fac', 'peak': -10.5}, 'mix.wav': {'sha256': 'cb59b3a7ddd5652506e804648a87f4d73d5ab318e3742aede95f4a9b1d784ff3', 'peak': -1.87}}, 'edits': {'mute': ['FX004', 'FX005', 'FX006', 'FX009', 'FX031', 'FX032', 'FX037', 'FX038', 'FX039', 'FX109', 'FX133', 'FX134', 'FX144', 'FX146'], 'gain_db': {'FX002': -1.5, 'FX003': -4, 'FX004': -3, 'FX050': 1, 'FX054': -4, 'FX090': 2, 'FX091': 2, 'FX104': 3, 'FX105': 3, 'FX106': 3, 'FX107': 3, 'FX150': 2.5, 'FX151': 2.5, 'FX152': 2.5, 'FX160': 1.5}}, 'mix.wav': {'LUFS': -17.6, 'dBTP': -1.9}, '707-radio.m4a': {'LUFS': -17.6, 'dBTP': -1.9}}
+peak 0.7484876394271851
+Traceback (most recent call last):
+  File "/Users/zhouhongli/my-projects/707-animal-apartment/studio/screening/rebuild.kzvWujbF/screening/conform.py", line 91, in <module>
+    if __name__=='__main__':main(P('screening')/sys.argv[1])
+  File "/Users/zhouhongli/my-projects/707-animal-apartment/studio/screening/rebuild.kzvWujbF/screening/conform.py", line 23, in main
+    path=(root/'local-media/second'/(src+'.mp4')).resolve().relative_to(root)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 929, in relative_to
+    raise ValueError("{!r} is not in the subpath of {!r}"
+ValueError: '/Users/zhouhongli/my-projects/707-animal-apartment/studio/local-media/second/shoe.mp4' is not in the subpath of '/Users/zhouhongli/my-projects/707-animal-apartment/studio/screening/rebuild.kzvWujbF' OR one path is relative and the other is absolute.

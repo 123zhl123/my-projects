@@ -1,0 +1,6 @@
+file '/Users/zhouhongli/my-projects/707-animal-apartment/research-lipsync-voice/pilot-A/build/01_hide_can.mp4'
+file '/Users/zhouhongli/my-projects/707-animal-apartment/research-lipsync-voice/pilot-A/build/02_dog_speak.mp4'
+file '/Users/zhouhongli/my-projects/707-animal-apartment/research-lipsync-voice/pilot-A/build/03_balcony_lock.mp4'
+file '/Users/zhouhongli/my-projects/707-animal-apartment/research-lipsync-voice/pilot-A/build/04_cat_speak.mp4'
+file '/Users/zhouhongli/my-projects/707-animal-apartment/research-lipsync-voice/pilot-A/build/05_clue_fish.mp4'
+file '/Users/zhouhongli/my-projects/707-animal-apartment/research-lipsync-voice/pilot-A/build/06_dog_freeze.mp4'

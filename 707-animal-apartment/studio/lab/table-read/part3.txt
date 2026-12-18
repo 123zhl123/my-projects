@@ -1,0 +1,7 @@
+file 'S28.wav'
+file 'S29.wav'
+file 'S30.wav'
+file 'S31.wav'
+file 'S33.wav'
+file 'S34.wav'
+file 'S35.wav'

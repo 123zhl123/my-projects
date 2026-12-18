@@ -1,0 +1,20 @@
+{
+  "columns": {
+    "post_id": "作品号",
+    "views": "播放次数",
+    "completion_rate": "完播比例"
+  },
+  "constants": {
+    "platform": "微信视频号",
+    "account_alias": "合成",
+    "version": "等电梯-plan",
+    "observed_at": "2026-12-01T12:00:00+08:00",
+    "age_hours": "24",
+    "start_h": 0,
+    "scope": "累计",
+    "platform_definition": "合成按播放计完播",
+    "source": "合成",
+    "denominator": "播放次数",
+    "duration_s": 123
+  }
+}

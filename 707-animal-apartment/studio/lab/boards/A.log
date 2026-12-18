@@ -1,0 +1,86 @@
+[Parsed_subtitles_27 @ 0x14d61e300] libass API version: 0x1701000
+[Parsed_subtitles_27 @ 0x14d61e300] libass source: tarball: 0.17.1
+[Parsed_subtitles_27 @ 0x14d61e300] Shaper: FriBidi 1.0.13 (SIMPLE) HarfBuzz-ng 9.0.0 (COMPLEX)
+[Parsed_subtitles_27 @ 0x14d61e300] Using font provider coretext
+[Parsed_subtitles_27 @ 0x14d61e300] libass wasn't built with ASS_FEATURE_WRAP_UNICODE support
+Input #0, png_pipe, from 'visual-test/input/S02.png':
+  Duration: N/A, bitrate: N/A
+  Stream #0:0: Video: png, rgb24(pc, gbr/unknown/unknown), 936x1664 [SAR 1:1 DAR 9:16], 30 fps, 30 tbr, 30 tbn
+Input #1, png_pipe, from 'visual-test/pickups/S03a.png':
+  Duration: N/A, bitrate: N/A
+  Stream #1:0: Video: png, rgb24(pc, gbr/unknown/unknown), 936x1664 [SAR 1:1 DAR 9:16], 30 fps, 30 tbr, 30 tbn
+Input #2, png_pipe, from 'visual-test/input/S03.png':
+  Duration: N/A, bitrate: N/A
+  Stream #2:0: Video: png, rgb24(pc, gbr/unknown/unknown), 936x1664 [SAR 1:1 DAR 9:16], 30 fps, 30 tbr, 30 tbn
+Input #3, png_pipe, from 'visual-test/input/S04.png':
+  Duration: N/A, bitrate: N/A
+  Stream #3:0: Video: png, rgb24(pc, gbr/unknown/unknown), 936x1664 [SAR 1:1 DAR 9:16], 30 fps, 30 tbr, 30 tbn
+Input #4, png_pipe, from 'visual-test/pickups/S04b.png':
+  Duration: N/A, bitrate: N/A
+  Stream #4:0: Video: png, rgb24(pc, gbr/unknown/unknown), 936x1664 [SAR 1:1 DAR 9:16], 30 fps, 30 tbr, 30 tbn
+[aist#5:0/pcm_s16le @ 0x14d61a050] Guessed Channel Layout: mono
+Input #5, wav, from 'lab/boards/dia.wav':
+  Metadata:
+    encoder         : Lavf63.16.100
+  Duration: 00:00:08.23, bitrate: 768 kb/s
+  Stream #5:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 48000 Hz, mono, s16, 768 kb/s
+Input #6, lavfi, from 'anoisesrc=color=pink:amplitude=0.004:seed=112:r=48000:d=8.234':
+  Duration: N/A, start: 0.000000, bitrate: 3072 kb/s
+  Stream #6:0: Audio: pcm_f64le, 48000 Hz, mono, dbl, 3072 kb/s
+Stream mapping:
+  Stream #0:0 (png) -> trim:default
+  Stream #1:0 (png) -> trim:default
+  Stream #2:0 (png) -> trim:default
+  Stream #3:0 (png) -> trim:default
+  Stream #4:0 (png) -> trim:default
+  Stream #5:0 (pcm_s16le) -> amix
+  Stream #6:0 (pcm_f64le) -> amix
+  subtitles:default -> Stream #0:0 (libx264)
+  afade:default -> Stream #0:1 (aac)
+Press [q] to stop, [?] for help
+[Parsed_subtitles_27 @ 0x13dc0bc90] libass API version: 0x1701000
+[Parsed_subtitles_27 @ 0x13dc0bc90] libass source: tarball: 0.17.1
+[Parsed_subtitles_27 @ 0x13dc0bc90] Shaper: FriBidi 1.0.13 (SIMPLE) HarfBuzz-ng 9.0.0 (COMPLEX)
+[Parsed_subtitles_27 @ 0x13dc0bc90] Using font provider coretext
+[Parsed_subtitles_27 @ 0x13dc0bc90] libass wasn't built with ASS_FEATURE_WRAP_UNICODE support
+[libx264 @ 0x14d61f8c0] using SAR=1/1
+[libx264 @ 0x14d61f8c0] using cpu capabilities: ARMv8 NEON
+[libx264 @ 0x14d61f8c0] profile High, level 3.1, 4:2:0, 8-bit
+[libx264 @ 0x14d61f8c0] 264 - core 164 r3190 7ed753b - H.264/MPEG-4 AVC codec - Copyleft 2003-2024 - http://www.videolan.org/x264.html - options: cabac=1 ref=1 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=2 psy=1 psy_rd=1.00:0.00 mixed_ref=0 me_range=16 chroma_me=1 trellis=0 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=0 threads=18 lookahead_threads=6 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=1 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=10 rc=crf mbtree=1 crf=17.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'delivery/707-board-A.mp4':
+  Metadata:
+    encoder         : Lavf61.7.100
+  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 720x1280 [SAR 1:1 DAR 9:16], q=2-31, 30 fps, 15360 tbn
+      Metadata:
+        encoder         : Lavc61.19.100 libx264
+      Side data:
+        cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, mono, fltp, 144 kb/s
+      Metadata:
+        encoder         : Lavc61.19.100 aac
+[Parsed_subtitles_27 @ 0x13dc0bc90] Error opening font: '/System/Library/PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc', 0
+[Parsed_subtitles_27 @ 0x13dc0bc90] Error opening font: '/System/Library/PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc', 0
+[Parsed_subtitles_27 @ 0x13dc0bc90] Error opening font: '/System/Library/PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc', 0
+[Parsed_subtitles_27 @ 0x13dc0bc90] Error opening font: '/System/Library/PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc', 0
+[Parsed_subtitles_27 @ 0x13dc0bc90] Error opening font: '/System/Library/PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc', 0
+[Parsed_subtitles_27 @ 0x13dc0bc90] Error opening font: '/System/Library/PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc', 0
+[Parsed_subtitles_27 @ 0x13dc0bc90] fontselect: (PingFang SC, 700, 0) -> /System/Library/AssetsV2/com_apple_MobileAsset_Font8/86ba2c91f017a3749571a82f2c6d890ac7ffb2fb.asset/AssetData/PingFang.ttc, -1, PingFangSC-Semibold
+frame=   72 fps=0.0 q=23.0 size=     256KiB time=00:00:02.33 bitrate= 898.9kbits/s speed=4.57x    [mp4 @ 0x14d61e700] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 0x14d61dcd0] video:931KiB audio:156KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.942854%
+frame=  247 fps=0.0 q=-1.0 Lsize=    1097KiB time=00:00:08.16 bitrate=1100.4kbits/s speed=9.43x    
+[libx264 @ 0x14d61f8c0] frame I:2     Avg QP:13.74  size:197264
+[libx264 @ 0x14d61f8c0] frame P:62    Avg QP:16.57  size:  8705
+[libx264 @ 0x14d61f8c0] frame B:183   Avg QP:20.86  size:   101
+[libx264 @ 0x14d61f8c0] consecutive B-frames:  0.8%  0.8%  1.2% 97.2%
+[libx264 @ 0x14d61f8c0] mb I  I16..4:  2.6% 16.7% 80.7%
+[libx264 @ 0x14d61f8c0] mb P  I16..4:  0.3%  0.8%  2.7%  P16..4:  4.5%  0.5%  0.6%  0.0%  0.0%    skip:90.7%
+[libx264 @ 0x14d61f8c0] mb B  I16..4:  0.1%  0.0%  0.0%  B16..8:  0.1%  0.0%  0.0%  direct: 0.8%  skip:99.0%  L0:38.2% L1:61.3% BI: 0.5%
+[libx264 @ 0x14d61f8c0] 8x8 transform intra:18.0% inter:43.9%
+[libx264 @ 0x14d61f8c0] coded y,uvDC,uvAC intra: 93.5% 86.3% 71.5% inter: 0.5% 1.5% 0.1%
+[libx264 @ 0x14d61f8c0] i16 v,h,dc,p: 23% 55%  8% 14%
+[libx264 @ 0x14d61f8c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 18% 22%  3%  6%  4%  6%  5%  6%
+[libx264 @ 0x14d61f8c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 20% 13%  3% 11%  7% 12%  6%  8%
+[libx264 @ 0x14d61f8c0] i8c dc,h,v,p: 36% 24% 29% 12%
+[libx264 @ 0x14d61f8c0] Weighted P-Frames: Y:1.6% UV:1.6%
+[libx264 @ 0x14d61f8c0] kb/s:925.65
+[aac @ 0x14d620bd0] Qavg: 1600.581

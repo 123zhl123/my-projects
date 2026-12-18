@@ -1,0 +1,62 @@
+[
+  {
+    "out": "voice/jaw710",
+    "image": "../visual-test/input/S03.png",
+    "embedding": "voice/jaw",
+    "prompt": "An alert golden retriever in a checked navy kerchief lifts his muzzle, gives two little soft excited woofs and closes his mouth. A quick, small movement of the lower jaw and lips, the dog's eyes widen subtly. The dog stays very attentive. Locked camera in a warm apartment, unchanged framing, natural canine anatomy.",
+    "seed": 710,
+    "frames": 41,
+    "anchors": [
+      [
+        5,
+        "voice/open.png"
+      ],
+      [
+        8,
+        "../visual-test/input/S03.png"
+      ],
+      [
+        13,
+        "voice/open.png"
+      ],
+      [
+        19,
+        "../visual-test/input/S03.png"
+      ],
+      [
+        24,
+        "voice/open.png"
+      ],
+      [
+        30,
+        "../visual-test/input/S03.png"
+      ]
+    ]
+  },
+  {
+    "out": "voice/jaw716",
+    "image": "../visual-test/input/S03.png",
+    "embedding": "voice/jaw",
+    "prompt": "An alert golden retriever in a checked navy kerchief lifts his muzzle, gives two little soft excited woofs and closes his mouth. A quick, small movement of the lower jaw and lips, the dog's eyes widen subtly. The dog stays very attentive. Locked camera in a warm apartment, unchanged framing, natural canine anatomy.",
+    "seed": 716,
+    "frames": 41,
+    "anchors": [
+      [
+        8,
+        "voice/open.png"
+      ],
+      [
+        16,
+        "../visual-test/input/S03.png"
+      ],
+      [
+        23,
+        "voice/open.png"
+      ],
+      [
+        32,
+        "../visual-test/input/S03.png"
+      ]
+    ]
+  }
+]

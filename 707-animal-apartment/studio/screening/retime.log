@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/Users/zhouhongli/my-projects/707-animal-apartment/studio/soundstage/foley.py", line 240, in <module>
+    raise ValueError(log)
+ValueError: 
+
+  Integrated loudness:
+    I:         -17.5 LUFS
+    Threshold: -31.8 LUFS
+
+  Loudness range:
+    LRA:        18.2 LU
+    Threshold: -41.8 LUFS
+    LRA low:   -36.3 LUFS
+    LRA high:  -18.1 LUFS
+
+  True peak:
+    Peak:       -0.8 dBFS
+[out#0/null @ 0x77cb008780] video:0KiB audio:11531KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:02:03.00 bitrate=N/A speed= 631x elapsed=0:00:00.19    
+

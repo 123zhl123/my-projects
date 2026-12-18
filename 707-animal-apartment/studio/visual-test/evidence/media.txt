@@ -1,0 +1,53 @@
+ffmpeg version 9.1 Copyright (c) 2000-2026 the FFmpeg developers
+originals/S02.png
+stream|codec_name=png|width=941|height=1672|display_aspect_ratio=N/A|duration=N/A
+originals/S03.png
+stream|codec_name=png|width=941|height=1672|display_aspect_ratio=N/A|duration=N/A
+originals/S04.png
+stream|codec_name=png|width=941|height=1672|display_aspect_ratio=N/A|duration=N/A
+originals/S23.png
+stream|codec_name=png|width=941|height=1672|display_aspect_ratio=N/A|duration=N/A
+originals/S34.png
+stream|codec_name=png|width=941|height=1671|display_aspect_ratio=N/A|duration=N/A
+input/S02.png
+stream|codec_name=png|width=936|height=1664|display_aspect_ratio=9:16|duration=N/A
+input/S03.png
+stream|codec_name=png|width=936|height=1664|display_aspect_ratio=9:16|duration=N/A
+input/S04.png
+stream|codec_name=png|width=936|height=1664|display_aspect_ratio=9:16|duration=N/A
+input/S23.png
+stream|codec_name=png|width=936|height=1664|display_aspect_ratio=9:16|duration=N/A
+input/S34.png
+stream|codec_name=png|width=936|height=1664|display_aspect_ratio=9:16|duration=N/A
+input/S03.wav
+stream|codec_name=pcm_s16le|sample_rate=24000|channels=1|duration=1.423667
+../lab/table-read/S02.wav
+ silence_start: 1.490625
+ silence_end: 1.587125 | silence_duration: 0.0965
+ silence_start: 1.803833
+ silence_end: 1.906125 | silence_duration: 0.102292
+ silence_start: 2.503958
+ silence_end: 2.648042 | silence_duration: 0.144083
+../lab/table-read/S03.wav
+ silence_start: 0
+ silence_end: 0.13025 | silence_duration: 0.13025
+ silence_start: 1.234875
+ silence_end: 1.423667 | silence_duration: 0.188792
+../lab/table-read/S04.wav
+ silence_start: 1.256833
+ silence_end: 1.438667 | silence_duration: 0.181833
+ silence_start: 1.991542
+ silence_end: 2.055208 | silence_duration: 0.0636667
+ silence_start: 2.560458
+ silence_end: 2.682208 | silence_duration: 0.12175
+ silence_start: 2.869958
+ silence_end: 3.0045 | silence_duration: 0.134542
+../lab/table-read/S34-v2.wav
+ silence_start: 0
+ silence_end: 0.132417 | silence_duration: 0.132417
+ silence_start: 1.373042
+ silence_end: 1.5625 | silence_duration: 0.189458
+936:1080:0:0
+n:1 R:0.868473 G:0.865272 B:0.823373 All:0.852373 (8.308339)
+936:464:0:1200
+n:1 R:0.600734 G:0.569555 B:0.566206 All:0.578832 (3.755443)

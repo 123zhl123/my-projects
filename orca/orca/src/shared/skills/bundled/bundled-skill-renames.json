@@ -1,0 +1,27 @@
+{
+  "orca-emulator": [
+    "develop-evobase-emulator"
+  ],
+  "orca-linear": [
+    "develop-evobase-linear"
+  ],
+  "orca-jira": [
+    "develop-evobase-jira"
+  ],
+  "orca-plugin-authoring": [
+    "develop-evobase-plugin-authoring"
+  ],
+  "orca-per-workspace-env": [
+    "develop-evobase-per-workspace-env"
+  ],
+  "orca-emulator-android": [
+    "develop-evobase-emulator-android"
+  ],
+  "orca-computer-use": [
+    "develop-evobase-computer-use",
+    "computer-use"
+  ],
+  "orca-cli": [
+    "develop-evobase-cli"
+  ]
+}

@@ -1,0 +1,137 @@
+Thu Dec 17 01:27:19 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.0
+curl: (92) HTTP/2 stream 1 was not closed cleanly: CANCEL (err 8)
+curl: (92) HTTP/2 stream 1 was not closed cleanly: CANCEL (err 8)
+curl: (92) HTTP/2 stream 1 was not closed cleanly: CANCEL (err 8)
+Thu Dec 17 01:31:47 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.100000000
+Thu Dec 17 01:31:47 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.200000000
+Thu Dec 17 01:32:13 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.300000000
+Thu Dec 17 01:32:33 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.400000000
+Thu Dec 17 01:32:33 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.500000000
+Thu Dec 17 01:32:33 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.600000000
+curl: (28) Operation too slow. Less than 20000 bytes/sec transferred the last 35 seconds
+curl: (35) TLS connect error: error:00000000:lib(0):func(0):reason(0)
+curl: (92) HTTP/2 stream 1 was not closed cleanly: CANCEL (err 8)
+curl: (92) HTTP/2 stream 1 was not closed cleanly: CANCEL (err 8)
+curl: (35) TLS connect error: error:00000000:lib(0):func(0):reason(0)
+curl: (92) HTTP/2 stream 1 was not closed cleanly: CANCEL (err 8)
+curl: (92) HTTP/2 stream 1 was not closed cleanly: CANCEL (err 8)
+curl: (92) HTTP/2 stream 1 was not closed cleanly: CANCEL (err 8)
+Thu Dec 17 01:34:35 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.700000000
+curl: (92) HTTP/2 stream 1 was not closed cleanly: CANCEL (err 8)
+curl: (35) TLS connect error: error:00000000:lib(0):func(0):reason(0)
+Traceback (most recent call last):
+  File "/Users/zhouhongli/my-projects/707-animal-apartment/studio/local-media/fetch.py", line 27, in <module>
+    fetch('Lightricks/LTX-Video','ltxv-2b-0.9.6-distilled-04-25.safetensors',6340744028,'94891bd4bd08de30d484befbfc54fdcffe6d1596a131baad700b9baa5e1de86b')
+  File "/Users/zhouhongli/my-projects/707-animal-apartment/studio/local-media/fetch.py", line 17, in fetch
+    for p in ex.map(part,range(0,size,100000000)):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/concurrent/futures/_base.py", line 608, in result_iterator
+    yield fs.pop().result()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/concurrent/futures/_base.py", line 445, in result
+    return self.__get_result()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/concurrent/futures/_base.py", line 390, in __get_result
+    raise self._exception
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/concurrent/futures/thread.py", line 52, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/Users/zhouhongli/my-projects/707-animal-apartment/studio/local-media/fetch.py", line 15, in part
+    raise RuntimeError(p)
+RuntimeError: ltxv-2b-0.9.6-distilled-04-25.safetensors.800000000
+Thu Dec 17 01:37:21 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.0
+Thu Dec 17 01:37:21 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.100000000
+Thu Dec 17 01:37:21 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.200000000
+Thu Dec 17 01:37:21 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.300000000
+Thu Dec 17 01:37:21 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.400000000
+Thu Dec 17 01:37:21 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.500000000
+Thu Dec 17 01:37:21 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.600000000
+Thu Dec 17 01:37:21 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.700000000
+Thu Dec 17 01:37:21 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.800000000
+Thu Dec 17 01:37:21 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.900000000
+Thu Dec 17 01:37:21 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.1000000000
+Thu Dec 17 01:37:21 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.1100000000
+Thu Dec 17 01:37:21 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.1200000000
+Thu Dec 17 01:37:22 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.1300000000
+Thu Dec 17 01:37:22 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.1400000000
+Thu Dec 17 01:37:22 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.1500000000
+Thu Dec 17 01:39:30 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.1600000000
+Thu Dec 17 01:39:30 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.1700000000
+Thu Dec 17 01:39:30 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.1800000000
+Thu Dec 17 01:39:30 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.1900000000
+Thu Dec 17 01:39:30 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.2000000000
+Thu Dec 17 01:39:31 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.2100000000
+Thu Dec 17 01:41:34 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.2200000000
+Thu Dec 17 01:41:35 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.2300000000
+Thu Dec 17 01:41:35 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.2400000000
+Thu Dec 17 01:41:35 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.2500000000
+Thu Dec 17 01:41:36 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.2600000000
+Thu Dec 17 01:41:36 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.2700000000
+Thu Dec 17 01:43:38 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.2800000000
+Thu Dec 17 01:43:40 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.2900000000
+Thu Dec 17 01:43:41 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.3000000000
+Thu Dec 17 01:43:41 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.3100000000
+Thu Dec 17 01:43:41 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.3200000000
+Thu Dec 17 01:43:42 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.3300000000
+Thu Dec 17 01:45:32 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.3400000000
+Thu Dec 17 01:45:33 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.3500000000
+Thu Dec 17 01:45:37 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.3600000000
+Thu Dec 17 01:45:38 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.3700000000
+Thu Dec 17 01:45:38 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.3800000000
+Thu Dec 17 01:45:41 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.3900000000
+Thu Dec 17 01:47:38 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.4000000000
+Thu Dec 17 01:47:39 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.4100000000
+Thu Dec 17 01:47:43 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.4200000000
+Thu Dec 17 01:47:44 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.4300000000
+Thu Dec 17 01:47:47 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.4400000000
+Thu Dec 17 01:47:48 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.4500000000
+Thu Dec 17 01:49:44 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.4600000000
+Thu Dec 17 01:49:44 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.4700000000
+Thu Dec 17 01:49:47 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.4800000000
+Thu Dec 17 01:49:49 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.4900000000
+Thu Dec 17 01:49:53 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.5000000000
+Thu Dec 17 01:49:53 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.5100000000
+Thu Dec 17 01:51:51 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.5200000000
+Thu Dec 17 01:51:51 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.5300000000
+Thu Dec 17 01:52:00 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.5400000000
+Thu Dec 17 01:52:00 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.5500000000
+Thu Dec 17 01:52:00 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.5600000000
+Thu Dec 17 01:52:00 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.5700000000
+Thu Dec 17 01:53:38 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.5800000000
+Thu Dec 17 01:53:40 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.5900000000
+Thu Dec 17 01:53:41 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.6000000000
+Thu Dec 17 01:53:43 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.6100000000
+Thu Dec 17 01:53:43 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.6200000000
+Thu Dec 17 01:53:43 2026 ltxv-2b-0.9.6-distilled-04-25.safetensors.6300000000
+Thu Dec 17 01:53:45 2026 94891bd4bd08de30d484befbfc54fdcffe6d1596a131baad700b9baa5e1de86b
+Thu Dec 17 01:55:41 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.0
+Thu Dec 17 01:55:41 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.100000000
+Thu Dec 17 01:55:41 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.200000000
+Thu Dec 17 01:55:41 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.300000000
+Thu Dec 17 01:55:41 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.400000000
+Thu Dec 17 01:55:41 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.500000000
+Thu Dec 17 01:57:31 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.600000000
+Thu Dec 17 01:57:32 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.700000000
+Thu Dec 17 01:57:35 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.800000000
+Thu Dec 17 01:57:35 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.900000000
+Thu Dec 17 01:57:36 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.1000000000
+Thu Dec 17 01:57:36 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.1100000000
+Thu Dec 17 01:59:25 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.1200000000
+Thu Dec 17 01:59:26 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.1300000000
+Thu Dec 17 01:59:31 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.1400000000
+Thu Dec 17 01:59:31 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.1500000000
+Thu Dec 17 01:59:33 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.1600000000
+Thu Dec 17 01:59:33 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.1700000000
+Thu Dec 17 02:01:17 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.1800000000
+Thu Dec 17 02:01:18 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.1900000000
+Thu Dec 17 02:01:25 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.2000000000
+Thu Dec 17 02:01:27 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.2100000000
+Thu Dec 17 02:01:28 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.2200000000
+Thu Dec 17 02:01:29 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.2300000000
+Thu Dec 17 02:03:09 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.2400000000
+Thu Dec 17 02:03:10 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.2500000000
+Thu Dec 17 02:03:21 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.2600000000
+Thu Dec 17 02:03:23 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.2700000000
+Thu Dec 17 02:03:23 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.2800000000
+Thu Dec 17 02:03:25 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.2900000000
+Thu Dec 17 02:04:31 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.3000000000
+Thu Dec 17 02:04:32 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.3100000000
+Thu Dec 17 02:04:34 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.3200000000
+Thu Dec 17 02:04:34 2026 t5-v1_1-xxl-encoder-Q5_K_M.gguf.3300000000
+Thu Dec 17 02:04:35 2026 b51cbb10b1a7aac6dd1c3b62f0ed908bfd06e0b42d2f3577d43e061361f51dae

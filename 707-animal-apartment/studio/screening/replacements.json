@@ -1,0 +1,18 @@
+{
+  "82": {
+    "end_30": 114
+  },
+  "118": {
+    "shot": "S03-close",
+    "source": "local-media/voice/jaw716.mp4",
+    "src_in_24": 0,
+    "start_30": 114,
+    "end_30": 157,
+    "review": "provisional",
+    "notes": "可见下颌尝试，开合两次，约束于问句范围，不能视为逐字同步。"
+  },
+  "146": {
+    "start_30": 157,
+    "src_in_24": 13
+  }
+}

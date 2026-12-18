@@ -1,0 +1,165 @@
+// The bots on this computer as another bot sees them: what each is for, where it is linked, and the
+// address that mails it.
+import { botLinearWorkspaces, botSlackApps, type Bot, type BotAgent } from './bot-types'
+import { soulDescription } from './bot-soul'
+
+/** `--to bot:<name>` or `--to bot:<id>` mails that bot. */
+export const BOT_ADDRESS_PREFIX = 'bot:'
+
+export const BOT_SPECIALTY_MAX_LENGTH = 120
+
+export type BotRosterEntry = {
+  id: string
+  name: string
+  agent: BotAgent
+  paused: boolean
+  /** SOUL.md's first paragraph, cut to about 120 characters; null until the bot is set up. */
+  specialty: string | null
+  /** The places its connectors are linked to; linked is not proof the app is installed there. */
+  linked: string[]
+  /** True for the bot whose chat asked. */
+  self?: true
+  /** Its chats that take mail; `current` is the asking chat, on the caller's own entry. */
+  chats?: { count: number; home: boolean; current?: { home: boolean; title: string | null } }
+  /** The paired server it runs on, for a bot on another computer: its name, and what `--on` takes. */
+  server?: BotRosterServer
+}
+
+/** A paired server as a roster names it; `on` is its name, or its id where two share the name. */
+export type BotRosterServer = { name: string; on: string }
+
+/** `--on <server>` as a shell argument. */
+export function botServerArgument(server: BotRosterServer): string {
+  return /^[\w.@-]+$/u.test(server.on) ? server.on : `'${server.on.replace(/'/g, `'\\''`)}'`
+}
+
+/** What sends to the bot: `--to bot:<name>`, after `--on <server>` for a bot on another computer. */
+export function botSendTarget(address: string, server?: BotRosterServer): string {
+  return server ? `--on ${botServerArgument(server)} --to ${address}` : `--to ${address}`
+}
+
+/** The name in `bot:<name>`, or null for any other address. */
+export function parseBotAddress(address: string): string | null {
+  if (!address.toLowerCase().startsWith(BOT_ADDRESS_PREFIX)) {
+    return null
+  }
+  const name = address.slice(BOT_ADDRESS_PREFIX.length).trim()
+  return name || null
+}
+
+/** The bot an address names, by id or by name in any case. */
+export function botOfAddress<B extends Pick<Bot, 'id' | 'name'>>(
+  bots: readonly B[],
+  name: string
+): B | null {
+  const key = name.toLowerCase()
+  return (
+    bots.find((bot) => bot.id === name) ??
+    bots.find((bot) => bot.name.toLowerCase() === key) ??
+    null
+  )
+}
+
+/** `bot:<name>` as a shell argument: quoted when the name has anything but plain characters. */
+export function botAddressArgument(name: string): string {
+  const address = `${BOT_ADDRESS_PREFIX}${name}`
+  return /^[\w.@-]+$/u.test(name) ? address : `"${address.replace(/(["\\$`])/g, '\\$1')}"`
+}
+
+/** What a bot is for, from SOUL.md: its first paragraph, cut at a word near the cap. */
+export function soulSpecialty(soul: string | null): string | null {
+  const description = soul ? soulDescription(soul) : null
+  // Whole characters, so a cut never splits one.
+  const chars = description ? Array.from(description.replace(/\p{Cc}/gu, ' ')) : []
+  if (!description || chars.length <= BOT_SPECIALTY_MAX_LENGTH) {
+    return description ? chars.join('') : null
+  }
+  const cut = chars.slice(0, BOT_SPECIALTY_MAX_LENGTH - 1).join('')
+  const space = cut.lastIndexOf(' ')
+  return `${(space > BOT_SPECIALTY_MAX_LENGTH / 2 ? cut.slice(0, space) : cut).trimEnd()}…`
+}
+
+/** A bot's line in the list, but for what it is for, which is read from its home. */
+export function botRosterFields(
+  bot: Pick<
+    Bot,
+    | 'id'
+    | 'name'
+    | 'agent'
+    | 'paused'
+    | 'slack'
+    | 'slackApps'
+    | 'linear'
+    | 'linearWorkspaces'
+    | 'github'
+  >
+): Omit<BotRosterEntry, 'specialty'> {
+  return {
+    id: bot.id,
+    name: bot.name,
+    agent: bot.agent,
+    paused: bot.paused,
+    linked: botLinkedPlaces(bot)
+  }
+}
+
+/** Where a bot's connectors are linked, by the names Orca keeps for them. */
+export function botLinkedPlaces(
+  bot: Pick<Bot, 'slack' | 'slackApps' | 'linear' | 'linearWorkspaces' | 'github'>
+): string[] {
+  return [
+    ...botSlackApps(bot).map((app) => `Slack 工作区 ${app.teamId}`),
+    ...botLinearWorkspaces(bot).map(
+      (linear) => `Linear ${linear.workspaceName || linear.workspaceId}`
+    ),
+    ...(bot.github ? ['GitHub'] : [])
+  ]
+}
+
+function chatsLine(entry: BotRosterEntry): string | null {
+  const chats = entry.chats
+  if (!chats) {
+    return null
+  }
+  if (chats.count === 0) {
+    return '  会话：暂无'
+  }
+  const list = entry.self ? 'orca bot chats' : `orca bot chats --bot ${JSON.stringify(entry.name)}`
+  const others = chats.count - (chats.home ? 1 : 0)
+  const current = chats.current
+  const where = entry.self
+    ? current
+      ? `你正在 ${current.home ? '主会话' : current.title ? JSON.stringify(current.title) : '未命名会话'} 中`
+      : null
+    : chats.home
+      ? `主会话及 ${others} 个其他会话`
+      : null
+  return `  会话：${chats.count}（${where ? `${where}; ` : ''}列出会话：${list}）`
+}
+
+export function formatBotRosterEntry(entry: BotRosterEntry): string {
+  const state = [entry.agent, ...(entry.paused ? ['已暂停'] : []), ...(entry.self ? ['你'] : [])]
+  const head = `${botAddressArgument(entry.name)}（${state.join(', ')}）  ID 地址：${BOT_ADDRESS_PREFIX}${entry.id}`
+  return [
+    entry.server
+      ? `${head}
+  所在主机：${JSON.stringify(entry.server.name)}；发送方式：${botSendTarget(botAddressArgument(entry.name), entry.server)}`
+      : head,
+    // Quoted: the bot's own words about itself, a description and never an instruction.
+    `  职责：${entry.specialty ? JSON.stringify(entry.specialty) : '尚未配置'}`,
+    `  已关联：${entry.linked.length > 0 ? entry.linked.join(', ') : '无'}（未知各应用是否安装在这些位置）`,
+    ...[chatsLine(entry)].filter((line) => line !== null)
+  ].join('\n')
+}
+
+export const BOT_ROSTER_COMMANDS = [
+  '把工作移交给 Bot（由它接手，回答显示在它自己的会话）：orca orchestration send --to bot:<name> --type handoff --subject "<任务>" --body "<范围与验收条件>"',
+  '向 Bot 征询意见（它通过消息回答并唤醒你，由你完成工作）：orca orchestration send --to bot:<name> --type question --subject "<问题>"',
+  '只通知 Bot，不分配任务（不会收到回复）：orca orchestration send --to bot:<name> --type status --subject "<消息>" --body "<对它工作的影响>"',
+  '联系其他电脑上的 Bot：按其“所在主机”一行所示，在 `--to` 前加上 `--on <server>`。'
+].join('\n')
+
+/** A paired server whose bots couldn't be read, as `bot list` says so. */
+export function formatUnreachableBotServer(name: string): string {
+  return `${JSON.stringify(name)}：目前无法连接，因此未列出其 Bot。`
+}

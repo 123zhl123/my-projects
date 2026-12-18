@@ -1,0 +1,111 @@
+{
+  "mode": "preview",
+  "frames": 71,
+  "missing": [],
+  "errors": [],
+  "dialogue": {
+    "count": 25,
+    "master_sha256": "c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c",
+    "LUFS": "-17.30",
+    "dBTP": "-2.00"
+  },
+  "stems": {
+    "dialogue": {
+      "path": "/Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/preview-0_fny2lz/dialogue.wav",
+      "sha256": "25f486681234a252306a92ae011b68310eb515347f24c754f683385c33c59d1c"
+    },
+    "room": null,
+    "foley": null,
+    "music": null
+  },
+  "manual": [
+    "逐镜动作与轴线、穿帮和近似重复",
+    "口型、拟音接触点与首尾听感",
+    "外挂中文字幕字体、手机安全区和断行",
+    "音画授权、真人审听与发布审批"
+  ],
+  "section": {
+    "core_frames": [
+      26,
+      97
+    ],
+    "actual_frames": [
+      26,
+      97
+    ],
+    "source_stems": {
+      "dialogue": {
+        "path": "/Users/zhouhongli/my-projects/707-animal-apartment/studio/lab/table-read-v2.wav",
+        "sha256": "c536195a9aa175aa7d9242eaa70132a28390f2dbe681bdaac2c9d3f87bfe357c"
+      }
+    },
+    "cuts": [
+      {
+        "track": "dialogue",
+        "edge": "tail",
+        "boundary_peak": 0.02447509765625
+      }
+    ],
+    "cues": [
+      {
+        "cue": "S02",
+        "start_sample": 5440,
+        "end_sample": 113600,
+        "lost_head": 0,
+        "lost_tail": 18944,
+        "needed_pre": 0,
+        "needed_post": 12
+      }
+    ]
+  },
+  "size": [
+    360,
+    640
+  ],
+  "music": "undecided",
+  "movie": {
+    "path": "/Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/preview-0_fny2lz/PREVIEW_S02-S02_26-97_360x640.mp4",
+    "sha256": "9475e0b1f9467ce8455d26b8c9ad59ae45f75e39ec4ea2e61df9bb9de87562dc",
+    "size": [
+      360,
+      640
+    ],
+    "expected": [
+      360,
+      640
+    ],
+    "video": "h264",
+    "audio": "aac",
+    "fps": "30/1",
+    "freeze": [],
+    "black": [],
+    "repeat": [],
+    "frames": 71,
+    "visual_sha256": "a37427457bcf27e5fa86615a899a7964767ad1561c2ab9cdd93340522eb7c0ee",
+    "LUFS": "-16.16",
+    "dBTP": "-1.95",
+    "bounds": [
+      [
+        "0.000000",
+        "2.366667"
+      ],
+      [
+        "0.000000",
+        "2.366667"
+      ]
+    ],
+    "errors": [],
+    "cut_MAE": {
+      "S02": [
+        0.04513888888888889,
+        0.03819444444444445
+      ]
+    }
+  },
+  "inputs": {
+    "/Users/zhouhongli/my-projects/707-animal-apartment/studio/preprod/shotplan.csv": "651105dd2316232390d7a4dba3d37f3821bf3f438db309d1aa78c2c71b5a8367",
+    "/Users/zhouhongli/my-projects/707-animal-apartment/studio/preprod/lines-v2.csv": "774351b0c1bdf0804923d70a0a91f39771f8e2b02c21884b69c726fd27eddbd9",
+    "/Users/zhouhongli/my-projects/707-animal-apartment/studio/preprod/lines-v2.srt": "c5432647f980d06bf28f4b8afda4af75a5074a259587d7a6ebd546f9d492bd40",
+    "/Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/section-ourxkbst/tail.csv": "5448bad53b45edab4287b14781eaa08c297c5149b2cad0232e2ae688a8eef743"
+  }
+}

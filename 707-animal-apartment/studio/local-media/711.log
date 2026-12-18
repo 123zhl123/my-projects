@@ -1,0 +1,30 @@
+/Users/zhouhongli/my-projects/707-animal-apartment/studio/local-media/.venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+0.86 encoded tensor(0.9543)
+3.2 1.0 0.9873040914535522
+3.68 0.9937 0.9835152626037598
+4.16 0.9875 0.9768163561820984
+4.63 0.9812 0.9731324315071106
+5.1 0.975 0.9194056987762451
+5.58 0.9094 0.7956259250640869
+6.05 0.725 0.731298565864563
+6.52 0.4219 0.9551360607147217
+20.47 done
+       22.44 real        26.50 user         5.96 sys
+         11301732352  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             4928766  page reclaims
+              290092  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                3953  voluntary context switches
+              114104  involuntary context switches
+        460187659098  instructions retired
+        135572958970  cycles elapsed
+         12721419920  peak memory footprint

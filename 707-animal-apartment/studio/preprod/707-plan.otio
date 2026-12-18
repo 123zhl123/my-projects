@@ -1,0 +1,1673 @@
+{
+    "OTIO_SCHEMA": "Timeline.1",
+    "metadata": {},
+    "name": "707 试验｜等电梯｜声音预排与待拍镜号",
+    "global_start_time": null,
+    "tracks": {
+        "OTIO_SCHEMA": "Stack.1",
+        "metadata": {},
+        "name": "tracks",
+        "source_range": null,
+        "effects": [],
+        "markers": [],
+        "enabled": true,
+        "color": null,
+        "children": [
+            {
+                "OTIO_SCHEMA": "Track.1",
+                "metadata": {},
+                "name": "待拍镜头 · 不含画面",
+                "source_range": null,
+                "effects": [],
+                "markers": [],
+                "enabled": true,
+                "color": null,
+                "children": [
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "0",
+                                "location": "门口",
+                                "out_frame": "26",
+                                "scene": "A",
+                                "shot_id": "S01",
+                                "sound_or_line": "拟音",
+                                "stage": "plan",
+                                "story_change": "听见异常",
+                                "visual_action": "木地板上一只拖鞋轻颤，镜外连续三下闷响"
+                            }
+                        },
+                        "name": "S01 听见异常",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 26.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "26",
+                                "location": "客厅",
+                                "out_frame": "97",
+                                "scene": "A",
+                                "shot_id": "S02",
+                                "sound_or_line": "猫｜楼下问，你能不能白天剁馅？",
+                                "stage": "plan",
+                                "story_change": "猫带来投诉",
+                                "visual_action": "狸花从玄关沿木地板向右穿过门框，耳朵向客厅转"
+                            }
+                        },
+                        "name": "S02 猫带来投诉",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 71.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "97",
+                                "location": "客厅",
+                                "out_frame": "158",
+                                "scene": "A",
+                                "shot_id": "S03",
+                                "sound_or_line": "狗｜你包饺子啦？",
+                                "stage": "plan",
+                                "story_change": "狗抓错重点",
+                                "visual_action": "金毛从沙发边弹起，鼻子立即朝厨房，前脚踏出地毯"
+                            }
+                        },
+                        "name": "S03 狗抓错重点",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 61.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "158",
+                                "location": "客厅",
+                                "out_frame": "273",
+                                "scene": "A",
+                                "shot_id": "S04",
+                                "sound_or_line": "猫｜你看这屋里，谁会包饺子？",
+                                "stage": "plan",
+                                "story_change": "给反问留停顿",
+                                "visual_action": "猫瞥厨房，再低头看自己两只前爪，画面切回空厨房"
+                            }
+                        },
+                        "name": "S04 给反问留停顿",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 115.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "273",
+                                "location": "玄关",
+                                "out_frame": "327",
+                                "scene": "A",
+                                "shot_id": "S05",
+                                "sound_or_line": "声音来自楼下发来的录音，短促手机播放结束音",
+                                "stage": "plan",
+                                "story_change": "确立声音线索",
+                                "visual_action": "空鞋柜下方三声闷响再次响起，两只耳朵先后转向画外"
+                            }
+                        },
+                        "name": "S05 确立声音线索",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 54.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "327",
+                                "location": "门口",
+                                "out_frame": "450",
+                                "scene": "B",
+                                "shot_id": "S06",
+                                "sound_or_line": "猫｜连着三天，晚上十一点半。",
+                                "stage": "plan",
+                                "story_change": "明确期限",
+                                "visual_action": "狸花前爪扒正歪掉的拖鞋，金毛贴地听"
+                            }
+                        },
+                        "name": "S06 明确期限",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 123.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "450",
+                                "location": "客厅",
+                                "out_frame": "540",
+                                "scene": "B",
+                                "shot_id": "S07",
+                                "sound_or_line": "狗｜今晚归我守夜。",
+                                "stage": "plan",
+                                "story_change": "角色立场",
+                                "visual_action": "金毛一路小跑绕进厨房，右侧出画，切向右移动入画"
+                            }
+                        },
+                        "name": "S07 角色立场",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 90.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "540",
+                                "location": "厨房",
+                                "out_frame": "660",
+                                "scene": "B",
+                                "shot_id": "S08",
+                                "sound_or_line": "猫画外｜你找什么？  狗画外｜我找点醋。",
+                                "stage": "plan",
+                                "story_change": "动机露馅",
+                                "visual_action": "金毛鼻尖顶开虚掩的橱柜，视线停在空碗"
+                            }
+                        },
+                        "name": "S08 动机露馅",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 120.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "660",
+                                "location": "客厅",
+                                "out_frame": "750",
+                                "scene": "B",
+                                "shot_id": "S09",
+                                "sound_or_line": "空心球声，接画外爪声",
+                                "stage": "plan",
+                                "story_change": "转入第一条线索",
+                                "visual_action": "一颗网球从沙发下滚出来，碰地板线停住"
+                            }
+                        },
+                        "name": "S09 转入第一条线索",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 90.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "750",
+                                "location": "客厅",
+                                "out_frame": "870",
+                                "scene": "B",
+                                "shot_id": "S10",
+                                "sound_or_line": "猫｜你上回说它丢了。",
+                                "stage": "plan",
+                                "story_change": "误判",
+                                "visual_action": "狸花从沙发上跳下，落在球后，低头端详"
+                            }
+                        },
+                        "name": "S10 误判",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 120.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "870",
+                                "location": "客厅",
+                                "out_frame": "990",
+                                "scene": "B",
+                                "shot_id": "S11",
+                                "sound_or_line": "狗｜它自己回来了。",
+                                "stage": "plan",
+                                "story_change": "用动作说谎",
+                                "visual_action": "狗刚要去叼球，听见后退半步假装打哈欠"
+                            }
+                        },
+                        "name": "S11 用动作说谎",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 120.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "990",
+                                "location": "客厅",
+                                "out_frame": "1080",
+                                "scene": "B",
+                                "shot_id": "S12",
+                                "sound_or_line": "球声与录音比较，留半秒",
+                                "stage": "plan",
+                                "story_change": "第一次排除",
+                                "visual_action": "猫拨球，球轻撞柜脚，空心声比录音尖"
+                            }
+                        },
+                        "name": "S12 第一次排除",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 90.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "1080",
+                                "location": "客厅",
+                                "out_frame": "1170",
+                                "scene": "B",
+                                "shot_id": "S13",
+                                "sound_or_line": "猫｜这声太轻。",
+                                "stage": "plan",
+                                "story_change": "球不再动",
+                                "visual_action": "猫按住球，金毛看着猫爪等她松开"
+                            }
+                        },
+                        "name": "S13 球不再动",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 90.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "1170",
+                                "location": "阳台",
+                                "out_frame": "1290",
+                                "scene": "C",
+                                "shot_id": "S14",
+                                "sound_or_line": "机器响，狗画外｜你听这声！",
+                                "stage": "plan",
+                                "story_change": "第二条线索",
+                                "visual_action": "洗衣机短促咚两下，狗转弯跑向阳台"
+                            }
+                        },
+                        "name": "S14 第二条线索",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 120.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "1290",
+                                "location": "阳台",
+                                "out_frame": "1410",
+                                "scene": "C",
+                                "shot_id": "S15",
+                                "sound_or_line": "机器减速声",
+                                "stage": "plan",
+                                "story_change": "跟错人",
+                                "visual_action": "金毛贴着圆窗歪头，鼻尖随着滚筒转了小半圈"
+                            }
+                        },
+                        "name": "S15 跟错人",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 120.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "1410",
+                                "location": "阳台",
+                                "out_frame": "1530",
+                                "scene": "C",
+                                "shot_id": "S16",
+                                "sound_or_line": "猫｜这台，昨天才送来。",
+                                "stage": "plan",
+                                "story_change": "猫补刀",
+                                "visual_action": "狸花站在门槛，从狗脸转看静止的滚筒"
+                            }
+                        },
+                        "name": "S16 猫补刀",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 120.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "1530",
+                                "location": "阳台",
+                                "out_frame": "1650",
+                                "scene": "C",
+                                "shot_id": "S17",
+                                "sound_or_line": "狗｜那它有不在场证明。",
+                                "stage": "plan",
+                                "story_change": "对视后切",
+                                "visual_action": "金毛扭头看门口，目光越过猫"
+                            }
+                        },
+                        "name": "S17 对视后切",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 120.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "1650",
+                                "location": "玄关",
+                                "out_frame": "1770",
+                                "scene": "C",
+                                "shot_id": "S18",
+                                "sound_or_line": "猫｜我下楼听。你照平时那样。",
+                                "stage": "plan",
+                                "story_change": "临时托付",
+                                "visual_action": "猫从屋内向门边走，狗从后跟上"
+                            }
+                        },
+                        "name": "S18 临时托付",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 120.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "1770",
+                                "location": "玄关",
+                                "out_frame": "1890",
+                                "scene": "C",
+                                "shot_id": "S19",
+                                "sound_or_line": "狗｜我平时早睡了。",
+                                "stage": "plan",
+                                "story_change": "立下反差",
+                                "visual_action": "猫出门。狗慢慢伏低，正好趴在门缝前"
+                            }
+                        },
+                        "name": "S19 立下反差",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 120.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "1890",
+                                "location": "玄关",
+                                "out_frame": "2010",
+                                "scene": "D",
+                                "shot_id": "S20",
+                                "sound_or_line": "电梯，楼上脚步经过",
+                                "stage": "plan",
+                                "story_change": "揭穿早睡",
+                                "visual_action": "走廊传来电梯声，狗耳朵跟着动，头立刻抬起"
+                            }
+                        },
+                        "name": "S20 揭穿早睡",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 120.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "2010",
+                                "location": "玄关",
+                                "out_frame": "2100",
+                                "scene": "D",
+                                "shot_id": "S21",
+                                "sound_or_line": "走廊残响",
+                                "stage": "plan",
+                                "story_change": "不是她",
+                                "visual_action": "脚步远去，金毛慢慢放下鼻子，仍望着门"
+                            }
+                        },
+                        "name": "S21 不是她",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 90.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "2100",
+                                "location": "玄关",
+                                "out_frame": "2220",
+                                "scene": "D",
+                                "shot_id": "S22",
+                                "sound_or_line": "同款铜牌声，不加配乐",
+                                "stage": "plan",
+                                "story_change": "重复里有变化",
+                                "visual_action": "门外出现两声轻微的黄铜牌相碰声，狗突然侧头"
+                            }
+                        },
+                        "name": "S22 重复里有变化",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 120.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "2220",
+                                "location": "玄关",
+                                "out_frame": "2340",
+                                "scene": "D",
+                                "shot_id": "S23",
+                                "sound_or_line": "接触帧逐次落拟音，取真实尾动",
+                                "stage": "plan",
+                                "story_change": "揭示第一层",
+                                "visual_action": "从背后见金毛趴着，尾巴在木地板砸出开场的节奏"
+                            }
+                        },
+                        "name": "S23 揭示第一层",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 120.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "2340",
+                                "location": "门口",
+                                "out_frame": "2430",
+                                "scene": "D",
+                                "shot_id": "S24",
+                                "sound_or_line": "猫｜找到了。",
+                                "stage": "plan",
+                                "story_change": "主人公并不知情",
+                                "visual_action": "门推开一条缝，狸花探头，狗僵住，尾巴出画"
+                            }
+                        },
+                        "name": "S24 主人公并不知情",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 90.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "2430",
+                                "location": "玄关",
+                                "out_frame": "2520",
+                                "scene": "D",
+                                "shot_id": "S25",
+                                "sound_or_line": "狗｜藏哪儿了？",
+                                "stage": "plan",
+                                "story_change": "台词与身体冲突",
+                                "visual_action": "金毛左右搜寻，屁股仍留原地"
+                            }
+                        },
+                        "name": "S25 台词与身体冲突",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 90.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "2520",
+                                "location": "门口",
+                                "out_frame": "2610",
+                                "scene": "D",
+                                "shot_id": "S26",
+                                "sound_or_line": "猫｜你后头。",
+                                "stage": "plan",
+                                "story_change": "定位",
+                                "visual_action": "狸花绕过狗肩侧看尾巴，朝地板点一下头"
+                            }
+                        },
+                        "name": "S26 定位",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 90.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "2610",
+                                "location": "玄关",
+                                "out_frame": "2700",
+                                "scene": "D",
+                                "shot_id": "S27",
+                                "sound_or_line": "最后一声后空半秒",
+                                "stage": "plan",
+                                "story_change": "确认",
+                                "visual_action": "狗回头一看，尾巴停住，屋里突然安静"
+                            }
+                        },
+                        "name": "S27 确认",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 90.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "2700",
+                                "location": "客厅",
+                                "out_frame": "2820",
+                                "scene": "E",
+                                "shot_id": "S28",
+                                "sound_or_line": "猫｜我这周换了晚班。",
+                                "stage": "plan",
+                                "story_change": "揭示第二层",
+                                "visual_action": "猫目光扫过玄关，转身看向墙上时钟，避开生文"
+                            }
+                        },
+                        "name": "S28 揭示第二层",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 120.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "2820",
+                                "location": "玄关",
+                                "out_frame": "2910",
+                                "scene": "E",
+                                "shot_id": "S29",
+                                "sound_or_line": "狗｜我知道啊。",
+                                "stage": "plan",
+                                "story_change": "走心留白",
+                                "visual_action": "金毛趴下，前爪掩住鼻头，眼睛瞄向门"
+                            }
+                        },
+                        "name": "S29 走心留白",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 90.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "2910",
+                                "location": "玄关",
+                                "out_frame": "3030",
+                                "scene": "E",
+                                "shot_id": "S30",
+                                "sound_or_line": "猫｜每天都等到十一点半？",
+                                "stage": "plan",
+                                "story_change": "明确等门的事实",
+                                "visual_action": "狸花踱回门边，低头嗅两只爪间凹下去的地垫边"
+                            }
+                        },
+                        "name": "S30 明确等门的事实",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 120.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "3030",
+                                "location": "玄关",
+                                "out_frame": "3120",
+                                "scene": "E",
+                                "shot_id": "S31",
+                                "sound_or_line": "狗｜我等电梯。",
+                                "stage": "plan",
+                                "story_change": "回收嘴硬",
+                                "visual_action": "狗鼻尖埋进前爪，耳朵微压，目光移开"
+                            }
+                        },
+                        "name": "S31 回收嘴硬",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 90.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "3120",
+                                "location": "客厅",
+                                "out_frame": "3240",
+                                "scene": "E",
+                                "shot_id": "S32",
+                                "sound_or_line": "布面摩擦声",
+                                "stage": "plan",
+                                "story_change": "行动代替解释",
+                                "visual_action": "猫从整齐的窝里扯出她自己的软垫一角向玄关拖"
+                            }
+                        },
+                        "name": "S32 行动代替解释",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 120.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "3240",
+                                "location": "玄关",
+                                "out_frame": "3360",
+                                "scene": "E",
+                                "shot_id": "S33",
+                                "sound_or_line": "猫｜以后在这儿等。",
+                                "stage": "plan",
+                                "story_change": "关系变化",
+                                "visual_action": "软垫滑入尾巴下，猫把垫角推齐再往外挪一点"
+                            }
+                        },
+                        "name": "S33 关系变化",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 120.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "3360",
+                                "location": "玄关",
+                                "out_frame": "3480",
+                                "scene": "E",
+                                "shot_id": "S34",
+                                "sound_or_line": "低哑布面声，狗｜那你等谁啊？",
+                                "stage": "plan",
+                                "story_change": "效果翻转",
+                                "visual_action": "金毛尾巴落在垫上，和开头相同节奏只剩轻扑声"
+                            }
+                        },
+                        "name": "S34 效果翻转",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 120.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "3480",
+                                "location": "玄关",
+                                "out_frame": "3600",
+                                "scene": "E",
+                                "shot_id": "S35",
+                                "sound_or_line": "猫｜等电梯。",
+                                "stage": "plan",
+                                "story_change": "最后一次嘴硬",
+                                "visual_action": "狸花挤到前爪之间，蜷成团，闭眼，下巴落到狗爪"
+                            }
+                        },
+                        "name": "S35 最后一次嘴硬",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 120.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "shot": {
+                                "in_frame": "3600",
+                                "location": "玄关",
+                                "out_frame": "3690",
+                                "scene": "E",
+                                "shot_id": "S36",
+                                "sound_or_line": "电梯远声，轻微呼噜",
+                                "stage": "plan",
+                                "story_change": "尾声",
+                                "visual_action": "电梯叮，两双耳朵同步动，谁都没起身，留环境声结束"
+                            }
+                        },
+                        "name": "S36 尾声",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 90.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    }
+                ],
+                "kind": "Video"
+            },
+            {
+                "OTIO_SCHEMA": "Track.1",
+                "metadata": {},
+                "name": "临时对白",
+                "source_range": null,
+                "effects": [],
+                "markers": [],
+                "enabled": true,
+                "color": null,
+                "children": [
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {},
+                        "name": "对白试读，含动作留白",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 3690.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 30.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "ExternalReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": {
+                                    "OTIO_SCHEMA": "TimeRange.1",
+                                    "duration": {
+                                        "OTIO_SCHEMA": "RationalTime.1",
+                                        "rate": 30.0,
+                                        "value": 3690.0
+                                    },
+                                    "start_time": {
+                                        "OTIO_SCHEMA": "RationalTime.1",
+                                        "rate": 30.0,
+                                        "value": 0.0
+                                    }
+                                },
+                                "available_image_bounds": null,
+                                "target_url": "../lab/table-read-v2.wav"
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    }
+                ],
+                "kind": "Audio"
+            }
+        ]
+    }
+}

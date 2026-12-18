@@ -1,0 +1,23 @@
+{
+  "movie_sha256": "4b3afaeb83c11ca68ae5a77e21de524bb86faa6ebcda26640ff662d78bd00fac",
+  "duration": 123,
+  "frames": 3690,
+  "segments": 50,
+  "used_sources": 47,
+  "select_s": 84.367,
+  "provisional_s": 38.633,
+  "temp_segments": 18,
+  "holds": 22,
+  "hold_sum_s": 13.37,
+  "longest_hold_s": 0.833,
+  "black_spans_ge_200ms": 0,
+  "LUFS": -18.5,
+  "dBTP": -2.5,
+  "corr_AAC_PCM": 0.999985,
+  "source_count": 73,
+  "source_s": 220.375,
+  "encode_s": 852.681,
+  "render_s": 2689.318,
+  "currency": "CNY",
+  "incremental_local_inference_fee": 0
+}

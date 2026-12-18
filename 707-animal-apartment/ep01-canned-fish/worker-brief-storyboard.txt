@@ -1,0 +1,41 @@
+继续复用你之前为《707 动物合租屋》生成 B 组定妆母版的画风与角色记忆！你生成的 B 组 5 张母版（01-05）已被用户正式定稿为母版。
+
+现在进入第 1 集（60 秒情景喜剧《顶级罐头失窃案》）正式美术生产阶段，请你一次性使用内置原生 image_gen，严格按照规格书生成全部 13 张 9:16 竖屏高清分镜参考图。
+
+【输入参考】
+1. 完整 13 张分镜图规格书（必须严格逐条阅读执行）：
+   `/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/storyboard-spec.md`
+2. 你之前生成的已定稿 B 组 5 张母版（已归档至此目录，务必用作 image_gen 参考图锚定角色、配饰、抱枕、茶几和 707 客厅质感）：
+   `/Users/zhouhongli/my-projects/707-animal-apartment/casting-master/`
+   - `01-lihua-turnaround.png`
+   - `02-golden-turnaround.png`
+   - `03-lihua-707-closeup.png`
+   - `04-golden-707-closeup.png`
+   - `05-707-duo-casting.png`
+
+【输出路径与命名】
+全部 13 张 PNG 输出到：
+`/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/storyboard-images/`
+精确文件名（必须一一对应，不要遗漏）：
+1. `01_hide_can.png`
+2. `02_sit_on_pillow.png`
+3. `03_cat_enter_hallway.png`
+4. `04_cat_sniff_plate.png`
+5. `05_dog_acting_hurt.png`
+6. `06_balcony_locked.png`
+7. `07_cat_prowl_circle.png`
+8. `08a_clue_pulltab.png`
+9. `08b_clue_bandana_fish.png`
+10. `09_cat_slap_pillow.png`
+11. `10_cat_high_judge.png`
+12. `11_door_block_chase.png`
+13. `12_cat_queen_ending.png`
+
+【质量铁律】
+1. 全部输出 9:16 竖屏单张实拍照片（推荐统一裁边至 `936 × 1664` 或同比例全出血高清 PNG），严禁任何文字、边框、分屏拼图或水印。
+2. 角色绝对不能串脸或丢配饰：
+   - 中华狸花猫：同一只精干狸花猫 + 额头清晰 M 纹 + 暗酒红细项圈 + 极小哑光黄铜圆牌。
+   - 浅金毛：同一只浅奶油金毛 + 微歪藏青底浅灰白细格纹棉布小领巾（`08b_clue_bandana_fish.png` 里领巾上清晰沾着一小块淡粉色金枪鱼肉碎和油渍）。
+3. 严禁穿人类衣服、严禁双脚直立、严禁夸张露诡异人牙、画面中严禁出现人类。
+4. 核心道具（金色圆形铁皮拉环空罐头盒、浅米灰花卉印花方形抱枕）跨镜头严格保持一致。
+5. 生成后请逐张自检非空及分辨率，若某张有明显穿帮（例如丢项圈/丢领巾/多长腿/罐头没画出来/肉渣看不清）请当场重画修正；完成后汇报 13 张落盘路径与自检结果，并把实跑提示词记录保存在 `/Users/zhouhongli/my-projects/707-animal-apartment/ep01-canned-fish/storyboard-images/prompts-log.md`。

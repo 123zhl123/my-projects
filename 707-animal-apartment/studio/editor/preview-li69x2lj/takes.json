@@ -1,0 +1,34 @@
+[
+  {
+    "shot": "S02",
+    "take": "tech",
+    "source": "/Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/section-ponsqw_n/TECH_SOURCE.mp4",
+    "review": "use",
+    "status": "selected",
+    "sha256": "50085b6860f57d401d7548452f40d0ff4021e5bc77da895bcfa8bbe7c91b406f",
+    "need": 71,
+    "fps": "30",
+    "source_frames": 300,
+    "width": 360,
+    "height": 640,
+    "start": 26,
+    "stop": 97,
+    "available30": 71,
+    "shortage": 0,
+    "used_source_interval": [
+      26,
+      97
+    ],
+    "skip30": 0,
+    "freeze": [],
+    "black": [],
+    "repeat": [],
+    "frames": 71,
+    "visual_sha256": "28d256ef4dd1fd77be09f616f3877e76c2d84360b3bd4150f74fbe74efc108fc",
+    "cache_hit": true,
+    "normalized": "/Users/zhouhongli/my-projects/707-animal-apartment/studio/editor/cache/33b04d044dcd2e40dce47f9c24288d044d9804b306c2fbead9f4a79198b62b0b.mp4",
+    "output_sha256": "e9cb6fb5771c32e3912868ff8193419b84ace62002e04efdfe5cbefd55526aef",
+    "used30": 71,
+    "usage": "71/71"
+  }
+]
